@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "latest": {
-    "version": "0.9.6.18",
-    "zipUrl": "https://github.com/Nevmerlyk/ISS26-Updates/releases/download/launcher-v0.9.6.18/ISS26-LauncherUpdate.zip",
-    "zipSha256": "5873A312356D39DCA4B4EC54D3BD34498DF6F560675970D679FF7781419D8150",
-    "launcherSha256": "6ABEAC228CC66DFD1E841B25CB6125651F428841E53211E377F9AB0F32AD0B91",
-    "updaterSha256": "55334E56E91C697D1A46F24665AB03799F2BCA1C654B25C8D2B64D561D87E258",
-    "notes": "ISS26 Academy 0.9.6.18 stable: Goal-driven Atlas evidence, simplified launcher, file drop and embedded ISS26 icon. Stable game patch unchanged."
+    "version": "0.9.6.20",
+    "zipUrl": "https://github.com/Nevmerlyk/ISS26-Updates/releases/download/launcher-v0.9.6.20/ISS26-LauncherUpdate.zip",
+    "zipSha256": "F59D5C8A9786867EC63B2EB272396B10492E852AF3391A1BBA8BB3536B8E1257",
+    "launcherSha256": "DBE5F42AD5DBF94B91D1024EDC3E481817268DD946494D438A73A3C53D6AE3B7",
+    "updaterSha256": "395A688E1AACE37BA42856117F9EC6961405A58089A306A22ED773C63574244B",
+    "notes": "ISS26 Academy 0.9.6.20 stable launcher: Practice footer layout, continuous diagnostics, Readers / Recorder, Calibrator Statistics, unified Executor and Reporter. Existing game and emulator unchanged."
   }
 }
