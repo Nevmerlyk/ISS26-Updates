@@ -1,12 +1,12 @@
 {
-  "schemaVersion": 1,
-  "channel": "test",
-  "latest": {
-    "version": "0.9.8-dev118-test",
-    "patchUrl": "https://github.com/Nevmerlyk/ISS26-Updates/releases/download/v0.9.8-dev118-test/ISS26_0.9.8_DEV118_Test.iss26p",
-    "patchSha256": "5D20B87E22A38D29C080B7EC0933AA88D3B3565769E3DBA4A8819ED9110B1C85",
-    "baseSha256": "D9B483BDEA7774346DF437FEBF038E68CB2C4AD9932A7AD993D3C2B1F620EA44",
-    "resultSha256": "7E8A057B47015BF063D6F6D18B52B6EE297D60969B489CECF6FAFD9D220A4FD2"
-  },
-  "notes": "DEV118 experimental cumulative graphics; static merge verified, emulator QA pending. Master League shared palette/texture risks and ceremony still unresolved. Stable 0.9.7 unchanged."
+    "schemaVersion":  1,
+    "channel":  "test",
+    "latest":  {
+                   "version":  "0.9.8-dev120-d41-test",
+                   "patchUrl":  "https://github.com/Nevmerlyk/ISS26-Updates/releases/download/v0.9.8-dev120-d41-test/ISS26_0.9.8_DEV120D41_Test.iss26p",
+                   "patchSha256":  "39625417C31A7AEF8706687777AC9E79A6F8B7C11964261631D39FB6F321D7FE",
+                   "baseSha256":  "D9B483BDEA7774346DF437FEBF038E68CB2C4AD9932A7AD993D3C2B1F620EA44",
+                   "resultSha256":  "C9E488E268DA07A171BF2AC44225E9CD4981EBA195840F15930020843514D3D3"
+               },
+    "notes":  "DEV120-D41 cumulative experimental graphics; 1745 sector guards and EDC/ECC verified offline. Atlas outlines preserved; selection masks incomplete; emulator QA pending. Stable 0.9.7 unchanged."
 }
