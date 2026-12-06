@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "latest": {
-    "version": "0.9.6.21",
-    "zipUrl": "https://github.com/Nevmerlyk/ISS26-Updates/releases/download/launcher-v0.9.6.21/ISS26-LauncherUpdate.zip",
-    "zipSha256": "54A1A1FC05C93DB0D7CF2A0F406DF7885E81CF2ABF977C7B2C5735F797471FC3",
-    "launcherSha256": "1C8DE1FE2CD0FC814A0A6E4106A3BE2324C771C4BC3FD874DA26AC96E94D2468",
-    "updaterSha256": "5D0FFDEB8B7C0929744B41E0CDB12EE611ECE593D0728931D943748A77CF5350",
-    "notes": "ISS26 Academy 0.9.6.21 stable: Numeric screenshot metadata, experimental atlas selection and input-settled diagnostic capture. Stable game patch unchanged."
+    "version": "0.9.6.22",
+    "zipUrl": "https://github.com/Nevmerlyk/ISS26-Updates/releases/download/launcher-v0.9.6.22/ISS26-LauncherUpdate.zip",
+    "zipSha256": "A7C7B08F4E6457E27F3A7DF11F9D5F58F4BD148809CCC61F89BA10A37E4F1B04",
+    "launcherSha256": "B0774DAD0D572A0119CACC3059ED4C943CDE1D02FF79679C54BD5FED5E087ACA",
+    "updaterSha256": "786F31749539A02D80A8FF45FB30DDF1B2AAE1CD9DCCBC6BC0544A2C5BC90DE8",
+    "notes": "ISS26 Academy 0.9.6.22 stable: Single-owner atlas capture, preserved per-frame CPU/input telemetry and verified D48 atlas reference. Stable game patch unchanged."
   }
 }
