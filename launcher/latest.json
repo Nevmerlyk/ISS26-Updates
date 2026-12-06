@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "latest": {
-    "version": "0.9.6.22",
-    "zipUrl": "https://github.com/Nevmerlyk/ISS26-Updates/releases/download/launcher-v0.9.6.22/ISS26-LauncherUpdate.zip",
-    "zipSha256": "A7C7B08F4E6457E27F3A7DF11F9D5F58F4BD148809CCC61F89BA10A37E4F1B04",
-    "launcherSha256": "B0774DAD0D572A0119CACC3059ED4C943CDE1D02FF79679C54BD5FED5E087ACA",
-    "updaterSha256": "786F31749539A02D80A8FF45FB30DDF1B2AAE1CD9DCCBC6BC0544A2C5BC90DE8",
-    "notes": "ISS26 Academy 0.9.6.22 stable: Single-owner atlas capture, preserved per-frame CPU/input telemetry and verified D48 atlas reference. Stable game patch unchanged."
+    "version": "0.9.6.23",
+    "zipUrl": "https://github.com/Nevmerlyk/ISS26-Updates/releases/download/launcher-v0.9.6.23/ISS26-LauncherUpdate.zip",
+    "zipSha256": "FE582CDD26AE72E30B2E0CDBC3BDF2EA4B688A94E3F1494791B9C3B7058CF0DF",
+    "launcherSha256": "5709F385A558157B8A2CE075DBDA5F59CA192C653944E3E72A29E569DFBFE59C",
+    "updaterSha256": "29C25454F229B2A13057F89817185A84946D85455EB6F693EB162B4B0325D1F9",
+    "notes": "ISS26 Academy 0.9.6.23 stable: Single-owner atlas capture, self-update on dropped test files with preserved restart path, session launcher version and verified D52 reference. Stable game patch unchanged."
   }
 }
