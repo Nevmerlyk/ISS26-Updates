@@ -2,11 +2,11 @@
     "schemaVersion":  1,
     "channel":  "test",
     "latest":  {
-                   "version":  "0.9.8-dev120-d41-test",
-                   "patchUrl":  "https://github.com/Nevmerlyk/ISS26-Updates/releases/download/v0.9.8-dev120-d41-test/ISS26_0.9.8_DEV120D41_Test.iss26p",
-                   "patchSha256":  "39625417C31A7AEF8706687777AC9E79A6F8B7C11964261631D39FB6F321D7FE",
+                   "version":  "0.9.8-dev120-d53-test",
+                   "patchUrl":  "https://github.com/Nevmerlyk/ISS26-Updates/releases/download/v0.9.8-dev120-d53-test/ISS26_0.9.8_DEV120D53_IndependentMasks_Test.iss26p",
+                   "patchSha256":  "CA76CB9793ECF05B27C70740F2CC11AD8CE2BF70DA5EAE73CF6DB3E8073FA574",
                    "baseSha256":  "D9B483BDEA7774346DF437FEBF038E68CB2C4AD9932A7AD993D3C2B1F620EA44",
-                   "resultSha256":  "C9E488E268DA07A171BF2AC44225E9CD4981EBA195840F15930020843514D3D3"
+                   "resultSha256":  "E96550EFF50F22104A1745D9A040CD464DC16E64A81D1787944A1A8EE7B7FFD0"
                },
-    "notes":  "DEV120-D41 cumulative experimental graphics; 1745 sector guards and EDC/ECC verified offline. Atlas outlines preserved; selection masks incomplete; emulator QA pending. Stable 0.9.7 unchanged."
+    "notes":  "DEV120-D53 cumulative experimental atlas masks and flag fixes. Static verification: 1745 sector guards and complete base/result SHA-256. Runtime QA pending. Stable unchanged."
 }
