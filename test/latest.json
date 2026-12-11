@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "channel": "test",
   "latest": {
-    "version": "0.9.8-dev120-d54-test",
-    "patchUrl": "https://github.com/Nevmerlyk/ISS26-Updates/releases/download/v0.9.8-dev120-d54-test/ISS26_DEV120D54_GeometryStage08_Candidate.iss26p",
-    "patchSha256": "FB59CCF0A45CF3F188D1691C6D21FB823C4320C32D36E4602EFA7CACD2727733",
+    "version": "0.9.8-dev120-d67-test",
+    "patchUrl": "https://github.com/Nevmerlyk/ISS26-Updates/releases/download/v0.9.8-dev120-d67-test/ISS26_DEV120D67_PanamaColombiaBorder_Candidate.iss26p",
+    "patchSha256": "5DA12E2F85EAF0D6174666312B07C99C8A66188DDBF20D4973AA9D3E508D728C",
     "baseSha256": "D9B483BDEA7774346DF437FEBF038E68CB2C4AD9932A7AD993D3C2B1F620EA44",
-    "resultSha256": "4136C885F8F5AE3319D1EDB96B6C48E716CEB325CB40976B6904B7E6415DF804"
+    "resultSha256": "1CD008343A01E1DCAD8FA4AEDF950887E0853871BF5A6C53C6773937D7A34B1D"
   },
-  "notes": "DEV120-D54 Geometry Stage 08; full image and sector guards verified; runtime QA pending. Stable unchanged."
+  "notes": "DEV120-D67 cumulative atlas candidate; full original/result SHA-256 and 1740 sector guards verified. Runtime QA pending. Stable unchanged."
 }
