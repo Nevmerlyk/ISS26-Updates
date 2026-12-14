@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "channel": "stable",
   "latest": {
-    "version": "0.9.7",
-    "patchUrl": "https://github.com/Nevmerlyk/ISS26-Updates/releases/download/v0.9.7/ISS26_0.9.7.iss26p",
-    "patchSha256": "A97C3DA1264FA46E0C0AF41E3BA600696C0D432F0D0279C8B29BF8AD5D0786B6",
+    "version": "0.9.8",
+    "patchUrl": "https://github.com/Nevmerlyk/ISS26-Updates/releases/download/v0.9.8-dev120-d67-test/ISS26_DEV120D67_PanamaColombiaBorder_Candidate.iss26p",
+    "patchSha256": "5DA12E2F85EAF0D6174666312B07C99C8A66188DDBF20D4973AA9D3E508D728C",
     "baseSha256": "D9B483BDEA7774346DF437FEBF038E68CB2C4AD9932A7AD993D3C2B1F620EA44",
-    "resultSha256": "5FDD5AF7432ECF79F0DB75BE2D1B2EC97D5874D907258AC920EBD4CCE2657AD5"
+    "resultSha256": "1CD008343A01E1DCAD8FA4AEDF950887E0853871BF5A6C53C6773937D7A34B1D"
   },
-  "notes": "Owner-designated stable: exact DEV84 Stage35. 779 original-sector guards and full derived Track 01 hash verified offline. Skin/hair adaptation approximate; face, beard and body work pending. Emulator/runtime QA pending. Test channel unchanged."
+  "notes": "Owner-designated stable: exact DEV120-D67 cumulative atlas patch, same binary as Test Game. Published asset SHA-256 matches test manifest; prior full image verification and 1740 sector guards reported. Known atlas artifacts (Cape Verde, near Madagascar, north of Brazil, west of Chile) and Master League map panning remain pending; comprehensive runtime QA not completed. Test channel and Android APK unchanged."
 }
