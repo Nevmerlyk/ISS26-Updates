@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "channel": "stable",
   "latest": {
-    "version": "0.9.9",
-    "patchUrl": "https://github.com/Nevmerlyk/ISS26-Updates/releases/download/v0.9.9/ISS26_0.9.9.iss26p",
-    "patchSha256": "3960B11E436BAC2641E157559C8F9D595922F5FF60943B856C99DCA4BC0E6974",
+    "version": "0.9.9.5",
+    "patchUrl": "https://github.com/Nevmerlyk/ISS26-Updates/releases/download/v0.9.9.5/ISS26_0.9.9.5.iss26p",
+    "patchSha256": "09B88A34484FAAD53AD0DB3BCCD977EF71C99B20F81AC82DE48A1921BBFB72E0",
     "baseSha256": "D9B483BDEA7774346DF437FEBF038E68CB2C4AD9932A7AD993D3C2B1F620EA44",
-    "resultSha256": "7E9AD3575EDB160B685316038D281B50891C870E90399C4CD6297AE60CE9B1D9"
+    "resultSha256": "B066A060A4EEF798D5114ACA7CB0B71443F69BAACF44A7058FD942BA595C1B36"
   },
-  "notes": "Atlas + Flags R3. Updated Exhibition mini flags for Algeria, DR Congo and Canada, atlas highlights and Colombia border, Master League player flags including Algeria and Turkey, and 24 club labels. Rosters unchanged. Verified on Windows with PCSX ReARMed. Android device and PCSX-Redux checks pending. Game patch only."
+  "notes": "ISS 26 0.9.9 R5. Master League adds 24 club crests and corrects 13 player flags. Updated Exhibition flags and fixed eight flags when returning from Master League. Rosters unchanged. Tested with PCSX ReARMed on Windows. PCSX-Redux and Android device tests pending. Game patch only."
 }
