@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "channel": "test",
   "latest": {
-    "version": "0.9.9-r8-test",
-    "patchUrl": "https://github.com/Nevmerlyk/ISS26-Updates/releases/download/v0.9.9-r8-test/ISS26_0.9.9_R8_Test.iss26p",
-    "patchSha256": "C5A2400D0C208E4E338B311E0F264FC19AEA52C7C8605D2ABE08563751089BE8",
+    "version": "0.9.9-r9-test",
+    "patchUrl": "https://github.com/Nevmerlyk/ISS26-Updates/releases/download/v0.9.9-r9-test/ISS26_0.9.9_R9_Test.iss26p",
+    "patchSha256": "0F18A1D437DEDB1D1B4C5869007A54B02AC71508172866EA19F252D4BA306856",
     "baseSha256": "D9B483BDEA7774346DF437FEBF038E68CB2C4AD9932A7AD993D3C2B1F620EA44",
-    "resultSha256": "9DDDF1585A9867EF9B79D3C26B1108CDBF2C8D7FC4006201FF2C9927C2BCEC94"
+    "resultSha256": "304DE71A1A715DD65F1FFC4C8F0BA523C14A36DCB6F7CAE4EC4FBDEE5DD3800D"
   },
-  "notes": "ISS 26 0.9.9 R8 Test. Cumulative game patch with updated Bosnia and Canada flags in Exhibition team selection, pre-match presentation and scoreboard. Verified in PCSX ReARMed on Windows, including the return from Master League. Stable 0.9.9 R5 is unchanged."
+  "notes": "ISS 26 0.9.9 R9 Test. Updated home, away and goalkeeper kits for 54 national teams and 24 clubs. Includes new previews, summer and winter sleeves, clearer numbers and automatic colour selection. Includes R8. Verified in PCSX ReARMed on Windows, including Master League. Stable 0.9.9 R5 is unchanged."
 }
