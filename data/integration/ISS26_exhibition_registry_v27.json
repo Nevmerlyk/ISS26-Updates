@@ -1,0 +1,956 @@
+{
+  "schema": "ISS26_exhibition_registry_v27",
+  "status": "APPROVED_SOURCE_TARGET_GRAPHICS_AND_BIO_CANDIDATES_NATIVE_BUILD_BLOCKED",
+  "reference_date": "2026-06-11",
+  "decision": "Replace Hungary with Greece, Nigeria with Georgia; add Serbia and Cameroon; preserve old identities and club memberships",
+  "active_national_teams": [
+    {
+      "team_id": "NAT_AUS",
+      "display_name": "AUSTRALIA",
+      "confederation": "AFC",
+      "world_cup_2026": true,
+      "exhibition": true,
+      "roster_source": {
+        "path": "data/fm26/ISS26_modern_game_slots_v20.csv",
+        "team_id": "NAT_AUS"
+      },
+      "legacy_disc_slot": 0,
+      "proposed_disc_slot": 0,
+      "native_slot_status": "OLD_REGISTRY_REFERENCE_REVALIDATE"
+    },
+    {
+      "team_id": "NAT_KSA",
+      "display_name": "SAUDI ARABIA",
+      "confederation": "AFC",
+      "world_cup_2026": true,
+      "exhibition": true,
+      "roster_source": {
+        "path": "data/fm26/ISS26_modern_game_slots_v20.csv",
+        "team_id": "NAT_KSA"
+      },
+      "legacy_disc_slot": 1,
+      "proposed_disc_slot": 1,
+      "native_slot_status": "OLD_REGISTRY_REFERENCE_REVALIDATE"
+    },
+    {
+      "team_id": "NAT_QAT",
+      "display_name": "QATAR",
+      "confederation": "AFC",
+      "world_cup_2026": true,
+      "exhibition": true,
+      "roster_source": {
+        "path": "data/fm26/ISS26_modern_game_slots_v20.csv",
+        "team_id": "NAT_QAT"
+      },
+      "legacy_disc_slot": 2,
+      "proposed_disc_slot": 2,
+      "native_slot_status": "OLD_REGISTRY_REFERENCE_REVALIDATE"
+    },
+    {
+      "team_id": "NAT_IRN",
+      "display_name": "IRAN",
+      "confederation": "AFC",
+      "world_cup_2026": true,
+      "exhibition": true,
+      "roster_source": {
+        "path": "data/fm26/ISS26_modern_game_slots_v20.csv",
+        "team_id": "NAT_IRN"
+      },
+      "legacy_disc_slot": 3,
+      "proposed_disc_slot": 3,
+      "native_slot_status": "OLD_REGISTRY_REFERENCE_REVALIDATE"
+    },
+    {
+      "team_id": "NAT_UZB",
+      "display_name": "UZBEK",
+      "confederation": "AFC",
+      "world_cup_2026": true,
+      "exhibition": true,
+      "roster_source": {
+        "path": "data/fm26/ISS26_modern_game_slots_v20.csv",
+        "team_id": "NAT_UZB"
+      },
+      "legacy_disc_slot": 4,
+      "proposed_disc_slot": 4,
+      "native_slot_status": "OLD_REGISTRY_REFERENCE_REVALIDATE"
+    },
+    {
+      "team_id": "NAT_KOR",
+      "display_name": "KOREA",
+      "confederation": "AFC",
+      "world_cup_2026": true,
+      "exhibition": true,
+      "roster_source": {
+        "path": "data/fm26/ISS26_modern_game_slots_v20.csv",
+        "team_id": "NAT_KOR"
+      },
+      "legacy_disc_slot": 5,
+      "proposed_disc_slot": 5,
+      "native_slot_status": "OLD_REGISTRY_REFERENCE_REVALIDATE"
+    },
+    {
+      "team_id": "NAT_JPN",
+      "display_name": "JAPAN",
+      "confederation": "AFC",
+      "world_cup_2026": true,
+      "exhibition": true,
+      "roster_source": {
+        "path": "data/fm26/ISS26_modern_game_slots_v20.csv",
+        "team_id": "NAT_JPN"
+      },
+      "legacy_disc_slot": 6,
+      "proposed_disc_slot": 6,
+      "native_slot_status": "OLD_REGISTRY_REFERENCE_REVALIDATE"
+    },
+    {
+      "team_id": "NAT_ARG",
+      "display_name": "ARGENTINA",
+      "confederation": "CONMEBOL",
+      "world_cup_2026": true,
+      "exhibition": true,
+      "roster_source": {
+        "path": "data/fm26/ISS26_modern_game_slots_v20.csv",
+        "team_id": "NAT_ARG"
+      },
+      "legacy_disc_slot": 7,
+      "proposed_disc_slot": 7,
+      "native_slot_status": "OLD_REGISTRY_REFERENCE_REVALIDATE"
+    },
+    {
+      "team_id": "NAT_URU",
+      "display_name": "URUGUAY",
+      "confederation": "CONMEBOL",
+      "world_cup_2026": true,
+      "exhibition": true,
+      "roster_source": {
+        "path": "data/fm26/ISS26_modern_game_slots_v20.csv",
+        "team_id": "NAT_URU"
+      },
+      "legacy_disc_slot": 8,
+      "proposed_disc_slot": 8,
+      "native_slot_status": "OLD_REGISTRY_REFERENCE_REVALIDATE"
+    },
+    {
+      "team_id": "NAT_PAR",
+      "display_name": "PARAGUAY",
+      "confederation": "CONMEBOL",
+      "world_cup_2026": true,
+      "exhibition": true,
+      "roster_source": {
+        "path": "data/fm26/ISS26_modern_game_slots_v20.csv",
+        "team_id": "NAT_PAR"
+      },
+      "legacy_disc_slot": 9,
+      "proposed_disc_slot": 9,
+      "native_slot_status": "OLD_REGISTRY_REFERENCE_REVALIDATE"
+    },
+    {
+      "team_id": "NAT_PAN",
+      "display_name": "PANAMA",
+      "confederation": "CONCACAF",
+      "world_cup_2026": true,
+      "exhibition": true,
+      "roster_source": {
+        "path": "data/fm26/ISS26_modern_game_slots_v20.csv",
+        "team_id": "NAT_PAN"
+      },
+      "legacy_disc_slot": 10,
+      "proposed_disc_slot": 10,
+      "native_slot_status": "OLD_REGISTRY_REFERENCE_REVALIDATE"
+    },
+    {
+      "team_id": "NAT_ECU",
+      "display_name": "ECUADOR",
+      "confederation": "CONMEBOL",
+      "world_cup_2026": true,
+      "exhibition": true,
+      "roster_source": {
+        "path": "data/fm26/ISS26_modern_game_slots_v20.csv",
+        "team_id": "NAT_ECU"
+      },
+      "legacy_disc_slot": 11,
+      "proposed_disc_slot": 11,
+      "native_slot_status": "OLD_REGISTRY_REFERENCE_REVALIDATE"
+    },
+    {
+      "team_id": "NAT_BRA",
+      "display_name": "BRAZIL",
+      "confederation": "CONMEBOL",
+      "world_cup_2026": true,
+      "exhibition": true,
+      "roster_source": {
+        "path": "data/fm26/ISS26_modern_game_slots_v20.csv",
+        "team_id": "NAT_BRA"
+      },
+      "legacy_disc_slot": 12,
+      "proposed_disc_slot": 12,
+      "native_slot_status": "OLD_REGISTRY_REFERENCE_REVALIDATE"
+    },
+    {
+      "team_id": "NAT_COL",
+      "display_name": "COLOMBIA",
+      "confederation": "CONMEBOL",
+      "world_cup_2026": true,
+      "exhibition": true,
+      "roster_source": {
+        "path": "data/fm26/ISS26_modern_game_slots_v20.csv",
+        "team_id": "NAT_COL"
+      },
+      "legacy_disc_slot": 13,
+      "proposed_disc_slot": 13,
+      "native_slot_status": "OLD_REGISTRY_REFERENCE_REVALIDATE"
+    },
+    {
+      "team_id": "NAT_CAN",
+      "display_name": "CANADA",
+      "confederation": "CONCACAF",
+      "world_cup_2026": true,
+      "exhibition": true,
+      "roster_source": {
+        "path": "data/fm26/ISS26_modern_game_slots_v20.csv",
+        "team_id": "NAT_CAN"
+      },
+      "legacy_disc_slot": 14,
+      "proposed_disc_slot": 14,
+      "native_slot_status": "OLD_REGISTRY_REFERENCE_REVALIDATE"
+    },
+    {
+      "team_id": "NAT_MEX",
+      "display_name": "MEXICO",
+      "confederation": "CONCACAF",
+      "world_cup_2026": true,
+      "exhibition": true,
+      "roster_source": {
+        "path": "data/fm26/ISS26_modern_game_slots_v20.csv",
+        "team_id": "NAT_MEX"
+      },
+      "legacy_disc_slot": 15,
+      "proposed_disc_slot": 15,
+      "native_slot_status": "OLD_REGISTRY_REFERENCE_REVALIDATE"
+    },
+    {
+      "team_id": "NAT_USA",
+      "display_name": "UNITED STATES",
+      "confederation": "CONCACAF",
+      "world_cup_2026": true,
+      "exhibition": true,
+      "roster_source": {
+        "path": "data/fm26/ISS26_modern_game_slots_v20.csv",
+        "team_id": "NAT_USA"
+      },
+      "legacy_disc_slot": 16,
+      "proposed_disc_slot": 16,
+      "native_slot_status": "OLD_REGISTRY_REFERENCE_REVALIDATE"
+    },
+    {
+      "team_id": "NAT_RSA",
+      "display_name": "SOUTH AFRICA",
+      "confederation": "CAF",
+      "world_cup_2026": true,
+      "exhibition": true,
+      "roster_source": {
+        "path": "data/fm26/ISS26_modern_game_slots_v20.csv",
+        "team_id": "NAT_RSA"
+      },
+      "legacy_disc_slot": 17,
+      "proposed_disc_slot": 17,
+      "native_slot_status": "OLD_REGISTRY_REFERENCE_REVALIDATE"
+    },
+    {
+      "team_id": "NAT_SEN",
+      "display_name": "SENEGAL",
+      "confederation": "CAF",
+      "world_cup_2026": true,
+      "exhibition": true,
+      "roster_source": {
+        "path": "data/fm26/ISS26_modern_game_slots_v20.csv",
+        "team_id": "NAT_SEN"
+      },
+      "legacy_disc_slot": 18,
+      "proposed_disc_slot": 18,
+      "native_slot_status": "OLD_REGISTRY_REFERENCE_REVALIDATE"
+    },
+    {
+      "team_id": "NAT_GEO",
+      "display_name": "GEORGIA",
+      "confederation": "UEFA",
+      "world_cup_2026": false,
+      "exhibition": true,
+      "roster_source": {
+        "path": "data/integration/ISS26_GRE_GEO_source_v26.json",
+        "team_id": "NAT_GEO"
+      },
+      "replaces": "NAT_NGA",
+      "proposed_disc_slot": 19,
+      "native_slot_status": "ALLOCATION_AND_NATIONALITY_LINKS_PENDING",
+      "graphics_status": "SOURCE_FLAGS_KIT_PALETTES_AND_GEOGRAPHIC_VECTORS_PREPARED_NATIVE_BINDING_PENDING",
+      "appearance_status": "INDIVIDUAL_CANDIDATE_RUNTIME_PENDING"
+    },
+    {
+      "team_id": "NAT_EGY",
+      "display_name": "EGYPT",
+      "confederation": "CAF",
+      "world_cup_2026": true,
+      "exhibition": true,
+      "roster_source": {
+        "path": "data/fm26/ISS26_modern_game_slots_v20.csv",
+        "team_id": "NAT_EGY"
+      },
+      "legacy_disc_slot": 20,
+      "proposed_disc_slot": 20,
+      "native_slot_status": "OLD_REGISTRY_REFERENCE_REVALIDATE"
+    },
+    {
+      "team_id": "NAT_TUN",
+      "display_name": "TUNISIA",
+      "confederation": "CAF",
+      "world_cup_2026": true,
+      "exhibition": true,
+      "roster_source": {
+        "path": "data/fm26/ISS26_modern_game_slots_v20.csv",
+        "team_id": "NAT_TUN"
+      },
+      "legacy_disc_slot": 21,
+      "proposed_disc_slot": 21,
+      "native_slot_status": "OLD_REGISTRY_REFERENCE_REVALIDATE"
+    },
+    {
+      "team_id": "NAT_MAR",
+      "display_name": "MOROCCO",
+      "confederation": "CAF",
+      "world_cup_2026": true,
+      "exhibition": true,
+      "roster_source": {
+        "path": "data/fm26/ISS26_modern_game_slots_v20.csv",
+        "team_id": "NAT_MAR"
+      },
+      "legacy_disc_slot": 22,
+      "proposed_disc_slot": 22,
+      "native_slot_status": "OLD_REGISTRY_REFERENCE_REVALIDATE"
+    },
+    {
+      "team_id": "NAT_BIH",
+      "display_name": "BOSNIA",
+      "confederation": "UEFA",
+      "world_cup_2026": true,
+      "exhibition": true,
+      "roster_source": {
+        "path": "data/fm26/ISS26_modern_game_slots_v20.csv",
+        "team_id": "NAT_BIH"
+      },
+      "legacy_disc_slot": 23,
+      "proposed_disc_slot": 23,
+      "native_slot_status": "OLD_REGISTRY_REFERENCE_REVALIDATE"
+    },
+    {
+      "team_id": "NAT_UKR",
+      "display_name": "UKRAINE",
+      "confederation": "UEFA",
+      "world_cup_2026": false,
+      "exhibition": true,
+      "roster_source": {
+        "path": "data/fm26/ISS26_modern_game_slots_v20.csv",
+        "team_id": "NAT_UKR"
+      },
+      "legacy_disc_slot": 24,
+      "proposed_disc_slot": 24,
+      "native_slot_status": "OLD_REGISTRY_REFERENCE_REVALIDATE"
+    },
+    {
+      "team_id": "NAT_TUR",
+      "display_name": "TURKEY",
+      "confederation": "UEFA",
+      "world_cup_2026": true,
+      "exhibition": true,
+      "roster_source": {
+        "path": "data/fm26/ISS26_modern_game_slots_v20.csv",
+        "team_id": "NAT_TUR"
+      },
+      "legacy_disc_slot": 25,
+      "proposed_disc_slot": 25,
+      "native_slot_status": "OLD_REGISTRY_REFERENCE_REVALIDATE"
+    },
+    {
+      "team_id": "NAT_NZL",
+      "display_name": "N.ZEAL",
+      "confederation": "OFC",
+      "world_cup_2026": true,
+      "exhibition": true,
+      "roster_source": {
+        "path": "data/fm26/ISS26_modern_game_slots_v20.csv",
+        "team_id": "NAT_NZL"
+      },
+      "legacy_disc_slot": 26,
+      "proposed_disc_slot": 26,
+      "native_slot_status": "OLD_REGISTRY_REFERENCE_REVALIDATE"
+    },
+    {
+      "team_id": "NAT_IRQ",
+      "display_name": "IRAQ",
+      "confederation": "AFC",
+      "world_cup_2026": true,
+      "exhibition": true,
+      "roster_source": {
+        "path": "data/fm26/ISS26_modern_game_slots_v20.csv",
+        "team_id": "NAT_IRQ"
+      },
+      "legacy_disc_slot": 27,
+      "proposed_disc_slot": 27,
+      "native_slot_status": "OLD_REGISTRY_REFERENCE_REVALIDATE"
+    },
+    {
+      "team_id": "NAT_JOR",
+      "display_name": "JORDAN",
+      "confederation": "AFC",
+      "world_cup_2026": true,
+      "exhibition": true,
+      "roster_source": {
+        "path": "data/fm26/ISS26_modern_game_slots_v20.csv",
+        "team_id": "NAT_JOR"
+      },
+      "legacy_disc_slot": 28,
+      "proposed_disc_slot": 28,
+      "native_slot_status": "OLD_REGISTRY_REFERENCE_REVALIDATE"
+    },
+    {
+      "team_id": "NAT_CUW",
+      "display_name": "CURACAO",
+      "confederation": "CONCACAF",
+      "world_cup_2026": true,
+      "exhibition": true,
+      "roster_source": {
+        "path": "data/fm26/ISS26_modern_game_slots_v20.csv",
+        "team_id": "NAT_CUW"
+      },
+      "legacy_disc_slot": 29,
+      "proposed_disc_slot": 29,
+      "native_slot_status": "OLD_REGISTRY_REFERENCE_REVALIDATE"
+    },
+    {
+      "team_id": "NAT_CRO",
+      "display_name": "CROATIA",
+      "confederation": "UEFA",
+      "world_cup_2026": true,
+      "exhibition": true,
+      "roster_source": {
+        "path": "data/fm26/ISS26_modern_game_slots_v20.csv",
+        "team_id": "NAT_CRO"
+      },
+      "legacy_disc_slot": 30,
+      "proposed_disc_slot": 30,
+      "native_slot_status": "OLD_REGISTRY_REFERENCE_REVALIDATE"
+    },
+    {
+      "team_id": "NAT_HAI",
+      "display_name": "HAITI",
+      "confederation": "CONCACAF",
+      "world_cup_2026": true,
+      "exhibition": true,
+      "roster_source": {
+        "path": "data/fm26/ISS26_modern_game_slots_v20.csv",
+        "team_id": "NAT_HAI"
+      },
+      "legacy_disc_slot": 31,
+      "proposed_disc_slot": 31,
+      "native_slot_status": "OLD_REGISTRY_REFERENCE_REVALIDATE"
+    },
+    {
+      "team_id": "NAT_GRE",
+      "display_name": "GREECE",
+      "confederation": "UEFA",
+      "world_cup_2026": false,
+      "exhibition": true,
+      "roster_source": {
+        "path": "data/integration/ISS26_GRE_GEO_source_v26.json",
+        "team_id": "NAT_GRE"
+      },
+      "replaces": "NAT_HUN",
+      "proposed_disc_slot": 32,
+      "native_slot_status": "ALLOCATION_AND_NATIONALITY_LINKS_PENDING",
+      "graphics_status": "SOURCE_FLAGS_KIT_PALETTES_AND_GEOGRAPHIC_VECTORS_PREPARED_NATIVE_BINDING_PENDING",
+      "appearance_status": "INDIVIDUAL_CANDIDATE_RUNTIME_PENDING"
+    },
+    {
+      "team_id": "NAT_AUT",
+      "display_name": "AUSTRIA",
+      "confederation": "UEFA",
+      "world_cup_2026": true,
+      "exhibition": true,
+      "roster_source": {
+        "path": "data/fm26/ISS26_modern_game_slots_v20.csv",
+        "team_id": "NAT_AUT"
+      },
+      "legacy_disc_slot": 33,
+      "proposed_disc_slot": 33,
+      "native_slot_status": "OLD_REGISTRY_REFERENCE_REVALIDATE"
+    },
+    {
+      "team_id": "NAT_COD",
+      "display_name": "DR CONGO",
+      "confederation": "CAF",
+      "world_cup_2026": true,
+      "exhibition": true,
+      "roster_source": {
+        "path": "data/fm26/ISS26_modern_game_slots_v20.csv",
+        "team_id": "NAT_COD"
+      },
+      "legacy_disc_slot": 34,
+      "proposed_disc_slot": 34,
+      "native_slot_status": "OLD_REGISTRY_REFERENCE_REVALIDATE"
+    },
+    {
+      "team_id": "NAT_POL",
+      "display_name": "POLAND",
+      "confederation": "UEFA",
+      "world_cup_2026": false,
+      "exhibition": true,
+      "roster_source": {
+        "path": "data/fm26/ISS26_modern_game_slots_v20.csv",
+        "team_id": "NAT_POL"
+      },
+      "legacy_disc_slot": 35,
+      "proposed_disc_slot": 35,
+      "native_slot_status": "OLD_REGISTRY_REFERENCE_REVALIDATE"
+    },
+    {
+      "team_id": "NAT_GHA",
+      "display_name": "GHANA",
+      "confederation": "CAF",
+      "world_cup_2026": true,
+      "exhibition": true,
+      "roster_source": {
+        "path": "data/fm26/ISS26_modern_game_slots_v20.csv",
+        "team_id": "NAT_GHA"
+      },
+      "legacy_disc_slot": 36,
+      "proposed_disc_slot": 36,
+      "native_slot_status": "OLD_REGISTRY_REFERENCE_REVALIDATE"
+    },
+    {
+      "team_id": "NAT_SWE",
+      "display_name": "SWEDEN",
+      "confederation": "UEFA",
+      "world_cup_2026": true,
+      "exhibition": true,
+      "roster_source": {
+        "path": "data/fm26/ISS26_modern_game_slots_v20.csv",
+        "team_id": "NAT_SWE"
+      },
+      "legacy_disc_slot": 37,
+      "proposed_disc_slot": 37,
+      "native_slot_status": "OLD_REGISTRY_REFERENCE_REVALIDATE"
+    },
+    {
+      "team_id": "NAT_NOR",
+      "display_name": "NORWAY",
+      "confederation": "UEFA",
+      "world_cup_2026": true,
+      "exhibition": true,
+      "roster_source": {
+        "path": "data/fm26/ISS26_modern_game_slots_v20.csv",
+        "team_id": "NAT_NOR"
+      },
+      "legacy_disc_slot": 38,
+      "proposed_disc_slot": 38,
+      "native_slot_status": "OLD_REGISTRY_REFERENCE_REVALIDATE"
+    },
+    {
+      "team_id": "NAT_DEN",
+      "display_name": "DENMARK",
+      "confederation": "UEFA",
+      "world_cup_2026": false,
+      "exhibition": true,
+      "roster_source": {
+        "path": "data/fm26/ISS26_modern_game_slots_v20.csv",
+        "team_id": "NAT_DEN"
+      },
+      "legacy_disc_slot": 39,
+      "proposed_disc_slot": 39,
+      "native_slot_status": "OLD_REGISTRY_REFERENCE_REVALIDATE"
+    },
+    {
+      "team_id": "NAT_GER",
+      "display_name": "GERMANY",
+      "confederation": "UEFA",
+      "world_cup_2026": true,
+      "exhibition": true,
+      "roster_source": {
+        "path": "data/fm26/ISS26_modern_game_slots_v20.csv",
+        "team_id": "NAT_GER"
+      },
+      "legacy_disc_slot": 40,
+      "proposed_disc_slot": 40,
+      "native_slot_status": "OLD_REGISTRY_REFERENCE_REVALIDATE"
+    },
+    {
+      "team_id": "NAT_CZE",
+      "display_name": "CZECH",
+      "confederation": "UEFA",
+      "world_cup_2026": true,
+      "exhibition": true,
+      "roster_source": {
+        "path": "data/fm26/ISS26_modern_game_slots_v20.csv",
+        "team_id": "NAT_CZE"
+      },
+      "legacy_disc_slot": 41,
+      "proposed_disc_slot": 41,
+      "native_slot_status": "OLD_REGISTRY_REFERENCE_REVALIDATE"
+    },
+    {
+      "team_id": "NAT_ITA",
+      "display_name": "ITALY",
+      "confederation": "UEFA",
+      "world_cup_2026": false,
+      "exhibition": true,
+      "roster_source": {
+        "path": "data/fm26/ISS26_modern_game_slots_v20.csv",
+        "team_id": "NAT_ITA"
+      },
+      "legacy_disc_slot": 42,
+      "proposed_disc_slot": 42,
+      "native_slot_status": "OLD_REGISTRY_REFERENCE_REVALIDATE"
+    },
+    {
+      "team_id": "NAT_SUI",
+      "display_name": "SWITZERLAND",
+      "confederation": "UEFA",
+      "world_cup_2026": true,
+      "exhibition": true,
+      "roster_source": {
+        "path": "data/fm26/ISS26_modern_game_slots_v20.csv",
+        "team_id": "NAT_SUI"
+      },
+      "legacy_disc_slot": 43,
+      "proposed_disc_slot": 43,
+      "native_slot_status": "OLD_REGISTRY_REFERENCE_REVALIDATE"
+    },
+    {
+      "team_id": "NAT_NED",
+      "display_name": "NETHERLANDS",
+      "confederation": "UEFA",
+      "world_cup_2026": true,
+      "exhibition": true,
+      "roster_source": {
+        "path": "data/fm26/ISS26_modern_game_slots_v20.csv",
+        "team_id": "NAT_NED"
+      },
+      "legacy_disc_slot": 44,
+      "proposed_disc_slot": 44,
+      "native_slot_status": "OLD_REGISTRY_REFERENCE_REVALIDATE"
+    },
+    {
+      "team_id": "NAT_BEL",
+      "display_name": "BELGIUM",
+      "confederation": "UEFA",
+      "world_cup_2026": true,
+      "exhibition": true,
+      "roster_source": {
+        "path": "data/fm26/ISS26_modern_game_slots_v20.csv",
+        "team_id": "NAT_BEL"
+      },
+      "legacy_disc_slot": 45,
+      "proposed_disc_slot": 45,
+      "native_slot_status": "OLD_REGISTRY_REFERENCE_REVALIDATE"
+    },
+    {
+      "team_id": "NAT_FRA",
+      "display_name": "FRANCE",
+      "confederation": "UEFA",
+      "world_cup_2026": true,
+      "exhibition": true,
+      "roster_source": {
+        "path": "data/fm26/ISS26_modern_game_slots_v20.csv",
+        "team_id": "NAT_FRA"
+      },
+      "legacy_disc_slot": 46,
+      "proposed_disc_slot": 46,
+      "native_slot_status": "OLD_REGISTRY_REFERENCE_REVALIDATE"
+    },
+    {
+      "team_id": "NAT_ESP",
+      "display_name": "SPAIN",
+      "confederation": "UEFA",
+      "world_cup_2026": true,
+      "exhibition": true,
+      "roster_source": {
+        "path": "data/fm26/ISS26_modern_game_slots_v20.csv",
+        "team_id": "NAT_ESP"
+      },
+      "legacy_disc_slot": 47,
+      "proposed_disc_slot": 47,
+      "native_slot_status": "OLD_REGISTRY_REFERENCE_REVALIDATE"
+    },
+    {
+      "team_id": "NAT_POR",
+      "display_name": "PORTUGAL",
+      "confederation": "UEFA",
+      "world_cup_2026": true,
+      "exhibition": true,
+      "roster_source": {
+        "path": "data/fm26/ISS26_modern_game_slots_v20.csv",
+        "team_id": "NAT_POR"
+      },
+      "legacy_disc_slot": 48,
+      "proposed_disc_slot": 48,
+      "native_slot_status": "OLD_REGISTRY_REFERENCE_REVALIDATE"
+    },
+    {
+      "team_id": "NAT_ENG",
+      "display_name": "ENGLAND",
+      "confederation": "UEFA",
+      "world_cup_2026": true,
+      "exhibition": true,
+      "roster_source": {
+        "path": "data/fm26/ISS26_modern_game_slots_v20.csv",
+        "team_id": "NAT_ENG"
+      },
+      "legacy_disc_slot": 49,
+      "proposed_disc_slot": 49,
+      "native_slot_status": "OLD_REGISTRY_REFERENCE_REVALIDATE"
+    },
+    {
+      "team_id": "NAT_CIV",
+      "display_name": "I.COAST",
+      "confederation": "CAF",
+      "world_cup_2026": true,
+      "exhibition": true,
+      "roster_source": {
+        "path": "data/fm26/ISS26_modern_game_slots_v20.csv",
+        "team_id": "NAT_CIV"
+      },
+      "legacy_disc_slot": 50,
+      "proposed_disc_slot": 50,
+      "native_slot_status": "OLD_REGISTRY_REFERENCE_REVALIDATE"
+    },
+    {
+      "team_id": "NAT_SCO",
+      "display_name": "SCOTLAND",
+      "confederation": "UEFA",
+      "world_cup_2026": true,
+      "exhibition": true,
+      "roster_source": {
+        "path": "data/fm26/ISS26_modern_game_slots_v20.csv",
+        "team_id": "NAT_SCO"
+      },
+      "legacy_disc_slot": 51,
+      "proposed_disc_slot": 51,
+      "native_slot_status": "OLD_REGISTRY_REFERENCE_REVALIDATE"
+    },
+    {
+      "team_id": "NAT_ALG",
+      "display_name": "ALGERIA",
+      "confederation": "CAF",
+      "world_cup_2026": true,
+      "exhibition": true,
+      "roster_source": {
+        "path": "data/fm26/ISS26_modern_game_slots_v20.csv",
+        "team_id": "NAT_ALG"
+      },
+      "legacy_disc_slot": 52,
+      "proposed_disc_slot": 52,
+      "native_slot_status": "OLD_REGISTRY_REFERENCE_REVALIDATE"
+    },
+    {
+      "team_id": "NAT_CPV",
+      "display_name": "C.VERDE",
+      "confederation": "CAF",
+      "world_cup_2026": true,
+      "exhibition": true,
+      "roster_source": {
+        "path": "data/fm26/ISS26_modern_game_slots_v20.csv",
+        "team_id": "NAT_CPV"
+      },
+      "legacy_disc_slot": 53,
+      "proposed_disc_slot": 53,
+      "native_slot_status": "OLD_REGISTRY_REFERENCE_REVALIDATE"
+    },
+    {
+      "team_id": "NAT_SRB",
+      "display_name": "SERBIA",
+      "confederation": "UEFA",
+      "world_cup_2026": false,
+      "exhibition": true,
+      "roster_source": {
+        "path": "data/integration/ISS26_national_expansion_SRB_CMR_20260611_v23.json",
+        "team_id": "NAT_SRB"
+      },
+      "replaces": null,
+      "proposed_disc_slot": null,
+      "native_slot_status": "ALLOCATION_AND_NATIONALITY_LINKS_PENDING",
+      "graphics_status": "SOURCE_FLAGS_KIT_PALETTES_AND_GEOGRAPHIC_VECTORS_PREPARED_NATIVE_BINDING_PENDING",
+      "appearance_status": "INDIVIDUAL_CANDIDATE_RUNTIME_PENDING"
+    },
+    {
+      "team_id": "NAT_CMR",
+      "display_name": "CAMEROON",
+      "confederation": "CAF",
+      "world_cup_2026": false,
+      "exhibition": true,
+      "roster_source": {
+        "path": "data/integration/ISS26_national_expansion_SRB_CMR_20260611_v23.json",
+        "team_id": "NAT_CMR"
+      },
+      "replaces": null,
+      "proposed_disc_slot": null,
+      "native_slot_status": "ALLOCATION_AND_NATIONALITY_LINKS_PENDING",
+      "graphics_status": "SOURCE_FLAGS_KIT_PALETTES_AND_GEOGRAPHIC_VECTORS_PREPARED_NATIVE_BINDING_PENDING",
+      "appearance_status": "INDIVIDUAL_CANDIDATE_RUNTIME_PENDING"
+    }
+  ],
+  "reserve_national_teams": [
+    {
+      "team_id": "NAT_NGA",
+      "display_name": "NIGERIA",
+      "confederation": "CAF",
+      "exhibition": false,
+      "retain_master_league_nationality": true,
+      "retain_flag": true,
+      "legacy_disc_slot": 19,
+      "retained_source_roster": {
+        "path": "data/fm26/ISS26_modern_game_slots_v20.csv",
+        "rows": 22
+      },
+      "retained_full_pool": {
+        "path": "data/fm26/ISS26_complete_working_pool_v20.csv",
+        "rows": 26
+      }
+    },
+    {
+      "team_id": "NAT_HUN",
+      "display_name": "HUNGARY",
+      "confederation": "UEFA",
+      "exhibition": false,
+      "retain_master_league_nationality": true,
+      "retain_flag": true,
+      "legacy_disc_slot": 32,
+      "retained_source_roster": {
+        "path": "data/fm26/ISS26_modern_game_slots_v20.csv",
+        "rows": 22
+      },
+      "retained_full_pool": {
+        "path": "data/fm26/ISS26_complete_working_pool_v20.csv",
+        "rows": 27
+      }
+    }
+  ],
+  "confederation_counts": {
+    "UEFA": 23,
+    "CAF": 11,
+    "AFC": 9,
+    "CONMEBOL": 6,
+    "CONCACAF": 6,
+    "OFC": 1
+  },
+  "world_cup_participants": 48,
+  "standard_national_team_count": 56,
+  "bonus_team_count": 4,
+  "bonus_policy": "unchanged",
+  "master_league": {
+    "club_count": 24,
+    "player_count": 528,
+    "source": "data/integration/v096_master_league_nationality_targets.json",
+    "source_blob": "0e2fc679924d5b7b568a367da996ab7c0440990a",
+    "preserve_all": true,
+    "retain_removed_nationality_players": [
+      {
+        "club": "CLB_KRY",
+        "source_slot": 22,
+        "player": "Miracle Williams",
+        "nationality": "NGA",
+        "identity_status": "SOURCE_LINKED_NOT_CERTIFIED"
+      },
+      {
+        "club": "CLB_LEV",
+        "source_slot": 18,
+        "player": "Nathan Tella",
+        "nationality": "NGA",
+        "identity_status": "SOURCE_LINKED_NOT_CERTIFIED"
+      },
+      {
+        "club": "CLB_ATM",
+        "source_slot": 11,
+        "player": "Ademola Lookman",
+        "nationality": "NGA",
+        "identity_status": "SOURCE_LINKED_NOT_CERTIFIED"
+      },
+      {
+        "club": "CLB_LIV",
+        "source_slot": 8,
+        "player": "Miloš Kerkez",
+        "nationality": "HUN",
+        "identity_status": "SOURCE_LINKED_NOT_CERTIFIED"
+      },
+      {
+        "club": "CLB_LIV",
+        "source_slot": 15,
+        "player": "Dominik Szoboszlai",
+        "nationality": "HUN",
+        "identity_status": "SOURCE_LINKED_NOT_CERTIFIED"
+      }
+    ],
+    "shared_identity_policy": "Reuse FM UID; physical references and legacy nationality mapping require validation; do not overwrite existing club players when replacing national roster slots."
+  },
+  "archive": {
+    "selected_reserve_csv": "data/integration/ISS26_HUN_NGA_reserve_v26.csv",
+    "selected_rows": 44,
+    "full_pool_source": "data/fm26/ISS26_complete_working_pool_v20.csv",
+    "full_pool_blob": "8e0936590b591c587d862da4f77fd7a94e816187",
+    "full_pool_rows": 53
+  },
+  "integration_guard": "Old eu_v096_registry.json remains immutable physical layout reference; no 56-team binary offsets inferred. Replacements and regional ordering require menu/atlas/nationality audit; new indices cannot be assigned by spreadsheet order.",
+  "qa": {
+    "active_teams": 56,
+    "wc_teams_present": 48,
+    "retained_legacy_teams": 52,
+    "new_or_replacement_teams": 4,
+    "new_player_slots": 88,
+    "selected_reserve_slots": 44,
+    "club_rows_preserved": 528,
+    "game_modified": false,
+    "appearance_pending_gre_geo": 0,
+    "estimated_weights_gre_geo": 0,
+    "appearance_body_pending_gre_geo": 14,
+    "published_profile_weights_gre_geo": 44,
+    "all_new_profiles": 88,
+    "all_new_skills": 1320,
+    "all_new_individual_appearance_profiles": 88,
+    "flag_buffers_verified": 18,
+    "club_source_blob_unchanged": true,
+    "source_registry_qa_passed": true
+  },
+  "source_blobs": {
+    "registry": "d690c184e87045379236ca5a27ca856d688a27ec",
+    "policy": "f2158daff90757eff69070b68e4a24b593d84013",
+    "slots": "efb332c7a672f4606eb3578c9255161863af6bcc",
+    "pool": "8e0936590b591c587d862da4f77fd7a94e816187",
+    "new": "0608bb2c1d755dcb9bfeb064cafcc90776e27d2e",
+    "exp": "5c310938eda32bd195b9078a26f7c403c96469f4",
+    "ml": "0e2fc679924d5b7b568a367da996ab7c0440990a",
+    "graphics": "8a67997401feeb605fb317287ab2d7c59ae5b721"
+  },
+  "graphics_source": {
+    "path": "data/integration/ISS26_new_nations_graphics_source_v27.json",
+    "blob": "8a67997401feeb605fb317287ab2d7c59ae5b721"
+  },
+  "native_build_gate": {
+    "status": "BLOCKED_CURRENT_BASELINE_AND_NATIVE_EXPANSION_MAPPING",
+    "verified_clean_track_sha256": "D9B483BDEA7774346DF437FEBF038E68CB2C4AD9932A7AD993D3C2B1F620EA44",
+    "current_stable": "0.9.9.5",
+    "required_patch_sha256": "09B88A34484FAAD53AD0DB3BCCD977EF71C99B20F81AC82DE48A1921BBFB72E0",
+    "required_patch": "ISS26_0.9.9.5.iss26p",
+    "required_result_sha256": "B066A060A4EEF798D5114ACA7CB0B71443F69BAACF44A7058FD942BA595C1B36",
+    "required_checks": [
+      "verify baseline patch and reconstructed disc SHA256; read back existing rosters and nationality links",
+      "audit 54->56 standard national table capacity including bonus index ranges and selection code",
+      "verify replacement mapping and retain former country flags for Master League",
+      "resolve all 88 player native identities and shared club records without overwriting unrelated player data",
+      "bind 4bpp flags to every verified screen/palette upload",
+      "register vector geography to native atlas using original control points, preserve unrelated pixels and existing original borders",
+      "bind kit roles to current TEX/CLUT resources; verify GK and number colors",
+      "recalculate EDC/ECC; verify all unrelated sectors; test Exhibition/ML and return transitions in emulator"
+    ],
+    "runtime_verified": false,
+    "stable_feed_changed": false,
+    "test_feed_changed": false
+  }
+}
