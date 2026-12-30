@@ -1,5 +1,5 @@
 {
-  "schema_version": 2,
+  "schema_version": 3,
   "applies_to": "ISS26 player database and future roster builds",
   "world_cup": {
     "participant_team_ids": [
@@ -112,14 +112,14 @@
       "NAT_HUN",
       "NAT_NGA"
     ],
-    "exhibition_target_registry": "data/integration/ISS26_exhibition_registry_v26.json",
+    "exhibition_target_registry": "data/integration/ISS26_exhibition_registry_v27.json",
     "preserve_reserve_full_pool_and_club_nationalities": true
   },
   "quality": {
     "do_not_override_fifa_membership": true,
     "do_not_guess_missing_attributes": true,
     "join_player_identity": "verified FM UID or matching name and birth date, review conflicts",
-    "data_status": "Approved v26 source registry; new 88 player source profiles and 44 archived selected reserve records; native allocation, appearance review and binary integration pending.",
+    "data_status": "Approved v27 source registry; 88 individual player profiles, all new skills, GRE/GEO published profile weights and face candidates; native build and runtime validation pending.",
     "source_precedence": "FIFA for registered tournament membership; historical national callups for non-WC membership; FM26 snapshot for candidate attributes; store provenance per field"
   }
 }
