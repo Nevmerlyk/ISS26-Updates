@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "applies_to": "ISS26 player database and future roster builds",
   "world_cup": {
     "participant_team_ids": [
@@ -82,14 +82,16 @@
     "superseded_for_membership": "November callup pool and all earlier predicted/current squad membership for these 48 teams; retain files as historical reference only"
   },
   "non_world_cup": {
-    "membership_source": "FM26 verified roster data",
+    "membership_source": "Pre-cutoff senior national callups and editorial 22-player selection, matched FM26 source candidates with field provenance",
     "remaining_standard_nations": [
       "NAT_UKR",
       "NAT_ITA",
       "NAT_DEN",
       "NAT_POL",
-      "NAT_HUN",
-      "NAT_NGA"
+      "NAT_SRB",
+      "NAT_CMR",
+      "NAT_GRE",
+      "NAT_GEO"
     ],
     "club_count": 24,
     "required_clubs": [
@@ -105,13 +107,19 @@
     "bonus_teams": {
       "count": 4,
       "policy": "preserve existing bonus-team identities; use FM26 data where applicable; do not invent rosters where no FM26 equivalent exists"
-    }
+    },
+    "reserve_nations": [
+      "NAT_HUN",
+      "NAT_NGA"
+    ],
+    "exhibition_target_registry": "data/integration/ISS26_exhibition_registry_v26.json",
+    "preserve_reserve_full_pool_and_club_nationalities": true
   },
   "quality": {
     "do_not_override_fifa_membership": true,
     "do_not_guess_missing_attributes": true,
     "join_player_identity": "verified FM UID or matching name and birth date, review conflicts",
-    "data_status": "policy only; full FIFA roster import and FM26 squad refresh not yet performed",
-    "source_precedence": "FIFA for registered tournament membership, FM26 for other roster membership and player attributes; store provenance per field"
+    "data_status": "Approved v26 source registry; new 88 player source profiles and 44 archived selected reserve records; native allocation, appearance review and binary integration pending.",
+    "source_precedence": "FIFA for registered tournament membership; historical national callups for non-WC membership; FM26 snapshot for candidate attributes; store provenance per field"
   }
 }
