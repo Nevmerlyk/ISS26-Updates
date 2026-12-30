@@ -1,7 +1,7 @@
 {
-  "schema": "ISS26_national_expansion_source_v24",
+  "schema": "ISS26_national_expansion_source_v25",
   "reference_date": "2026-06-11",
-  "status": "COMPLETE_PLAYABLE_SOURCE_CANDIDATES_NATIVE_ALLOCATION_PENDING",
+  "status": "INDIVIDUAL_APPEARANCE_CANDIDATES_NATIVE_ALLOCATION_PENDING",
   "policy": {
     "selection": "editorial 22-player squads based on call-ups available before cutoff, with selected historical recalls; not official World Cup squads",
     "preserve_existing_54": true,
@@ -23,7 +23,7 @@
       }
     ],
     "weights": "published profile weights where available (not necessarily measured exactly at cutoff); explicitly marked BMI-based game estimates otherwise",
-    "appearance": "raw profile fields retained; no native hair/skin/face codes assigned without verified mapping"
+    "appearance": "Individual UID-linked WE2002-compatible selector candidates or named photo approximations. Some body selectors intentionally null. Club and national identity shared, runtime and physical reference allocation pending."
   },
   "sources": {
     "sr_march": "https://fss.rs/selektor-veljko-paunovic-saopstio-spisak-igraca-za-meceve-protiv-spanije-i-saudijske-arabije/?script=lat",
@@ -137,7 +137,7 @@
           "roster_source": "sr_march",
           "roster_status": "HISTORICAL_CALLUP_CANDIDATE",
           "shirt_number": 23,
-          "appearance_status": "RAW_PROFILE_RETAINED_NATIVE_VISUAL_REVIEW_PENDING",
+          "appearance_status": "INDIVIDUAL_NATIVE_CANDIDATE_RUNTIME_PENDING",
           "native_record_id": null,
           "weight_kg": 90,
           "preferred_foot": "R",
@@ -178,6 +178,46 @@
               "142",
               "1"
             ]
+          },
+          "game_appearance": {
+            "profile_id": "APPEARANCE:UID:62142830",
+            "fields": {
+              "hair": 24,
+              "hair_color": 0,
+              "facial_hair": 5,
+              "facial_color": 0,
+              "skin_shade": 0,
+              "body_type": 4
+            },
+            "editor_display_codes": {
+              "hair": "k1",
+              "hair_color": "a",
+              "facial_hair": "f",
+              "facial_color": "a",
+              "skin_shade": "a",
+              "body_type": "e"
+            },
+            "values": [
+              24,
+              0,
+              5,
+              0,
+              0,
+              4
+            ],
+            "source_type": "WE2002_EDITOR_PRESET_NAME_DOB_MATCH",
+            "source": "https://github.com/zetaprog/Easy-Mcr-Winning-Eleven-2002-PS1/blob/30af1fe59cf96beee3b066f6cdfcb1b6f3df37cc/fifatomcr/bin/Debug/net8.0-windows10.0.17763.0/mydatabase.db",
+            "source_date": "source commit 2026-05; individual appearance date unknown",
+            "source_identity": {
+              "we_id": 224836,
+              "name": "Vanja Milinković-Savić",
+              "dob": "1997-02-20"
+            },
+            "description": "Imported source model selector codes, historical model not guaranteed exact on 2026-06-11.",
+            "runtime_verified": false,
+            "body_status": "MODEL_CANDIDATE",
+            "field_status": "SOURCE_PRESET_NATIVE_PAL_RUNTIME_PENDING",
+            "club_reuse_policy": "Same profile UID across national and club memberships; club binary unchanged."
           }
         },
         {
@@ -260,7 +300,7 @@
           "roster_source": "sr_march",
           "roster_status": "HISTORICAL_CALLUP_CANDIDATE",
           "shirt_number": 12,
-          "appearance_status": "RAW_PROFILE_RETAINED_NATIVE_VISUAL_REVIEW_PENDING",
+          "appearance_status": "INDIVIDUAL_NATIVE_CANDIDATE_RUNTIME_PENDING",
           "native_record_id": null,
           "weight_kg": 89,
           "preferred_foot": "R",
@@ -301,6 +341,46 @@
               "140",
               "6"
             ]
+          },
+          "game_appearance": {
+            "profile_id": "APPEARANCE:UID:62216198",
+            "fields": {
+              "hair": 0,
+              "hair_color": 1,
+              "facial_hair": 2,
+              "facial_color": 2,
+              "skin_shade": 1,
+              "body_type": 3
+            },
+            "editor_display_codes": {
+              "hair": "a1",
+              "hair_color": "b",
+              "facial_hair": "c",
+              "facial_color": "c",
+              "skin_shade": "b",
+              "body_type": "d"
+            },
+            "values": [
+              0,
+              1,
+              2,
+              2,
+              1,
+              3
+            ],
+            "source_type": "WE2002_EDITOR_PRESET_NAME_DOB_MATCH",
+            "source": "https://github.com/zetaprog/Easy-Mcr-Winning-Eleven-2002-PS1/blob/30af1fe59cf96beee3b066f6cdfcb1b6f3df37cc/fifatomcr/bin/Debug/net8.0-windows10.0.17763.0/mydatabase.db",
+            "source_date": "source commit 2026-05; individual appearance date unknown",
+            "source_identity": {
+              "we_id": 269626,
+              "name": "Đorđe Petrović",
+              "dob": "1999-10-08"
+            },
+            "description": "Imported source model selector codes, historical model not guaranteed exact on 2026-06-11.",
+            "runtime_verified": false,
+            "body_status": "MODEL_CANDIDATE",
+            "field_status": "SOURCE_PRESET_NATIVE_PAL_RUNTIME_PENDING",
+            "club_reuse_policy": "Same profile UID across national and club memberships; club binary unchanged."
           }
         },
         {
@@ -383,7 +463,7 @@
           "roster_source": "sr_march",
           "roster_status": "HISTORICAL_CALLUP_CANDIDATE",
           "shirt_number": 4,
-          "appearance_status": "RAW_PROFILE_RETAINED_NATIVE_VISUAL_REVIEW_PENDING",
+          "appearance_status": "INDIVIDUAL_NATIVE_CANDIDATE_RUNTIME_PENDING",
           "native_record_id": null,
           "weight_kg": 92,
           "preferred_foot": "R",
@@ -424,6 +504,46 @@
               "146",
               "3"
             ]
+          },
+          "game_appearance": {
+            "profile_id": "APPEARANCE:UID:62191195",
+            "fields": {
+              "hair": 22,
+              "hair_color": 0,
+              "facial_hair": 0,
+              "facial_color": 0,
+              "skin_shade": 0,
+              "body_type": 4
+            },
+            "editor_display_codes": {
+              "hair": "i3",
+              "hair_color": "a",
+              "facial_hair": "a",
+              "facial_color": "a",
+              "skin_shade": "a",
+              "body_type": "e"
+            },
+            "values": [
+              22,
+              0,
+              0,
+              0,
+              0,
+              4
+            ],
+            "source_type": "WE2002_EDITOR_PRESET_NAME_DOB_MATCH",
+            "source": "https://github.com/zetaprog/Easy-Mcr-Winning-Eleven-2002-PS1/blob/30af1fe59cf96beee3b066f6cdfcb1b6f3df37cc/fifatomcr/bin/Debug/net8.0-windows10.0.17763.0/mydatabase.db",
+            "source_date": "source commit 2026-05; individual appearance date unknown",
+            "source_identity": {
+              "we_id": 238095,
+              "name": "Nikola Milenković",
+              "dob": "1997-10-12"
+            },
+            "description": "Imported source model selector codes, historical model not guaranteed exact on 2026-06-11.",
+            "runtime_verified": false,
+            "body_status": "MODEL_CANDIDATE",
+            "field_status": "SOURCE_PRESET_NATIVE_PAL_RUNTIME_PENDING",
+            "club_reuse_policy": "Same profile UID across national and club memberships; club binary unchanged."
           }
         },
         {
@@ -511,7 +631,7 @@
           "roster_source": "sr_march",
           "roster_status": "HISTORICAL_CALLUP_CANDIDATE",
           "shirt_number": 3,
-          "appearance_status": "RAW_PROFILE_RETAINED_NATIVE_VISUAL_REVIEW_PENDING",
+          "appearance_status": "INDIVIDUAL_NATIVE_CANDIDATE_RUNTIME_PENDING",
           "native_record_id": null,
           "weight_kg": 88,
           "preferred_foot": "L",
@@ -552,6 +672,46 @@
               "140",
               "1"
             ]
+          },
+          "game_appearance": {
+            "profile_id": "APPEARANCE:UID:62220026",
+            "fields": {
+              "hair": 21,
+              "hair_color": 2,
+              "facial_hair": 6,
+              "facial_color": 2,
+              "skin_shade": 0,
+              "body_type": 3
+            },
+            "editor_display_codes": {
+              "hair": "i2",
+              "hair_color": "c",
+              "facial_hair": "g",
+              "facial_color": "c",
+              "skin_shade": "a",
+              "body_type": "d"
+            },
+            "values": [
+              21,
+              2,
+              6,
+              2,
+              0,
+              3
+            ],
+            "source_type": "WE2002_EDITOR_PRESET_NAME_DOB_MATCH",
+            "source": "https://github.com/zetaprog/Easy-Mcr-Winning-Eleven-2002-PS1/blob/30af1fe59cf96beee3b066f6cdfcb1b6f3df37cc/fifatomcr/bin/Debug/net8.0-windows10.0.17763.0/mydatabase.db",
+            "source_date": "source commit 2026-05; individual appearance date unknown",
+            "source_identity": {
+              "we_id": 254840,
+              "name": "Strahinja Pavlović",
+              "dob": "2001-05-24"
+            },
+            "description": "Imported source model selector codes, historical model not guaranteed exact on 2026-06-11.",
+            "runtime_verified": false,
+            "body_status": "MODEL_CANDIDATE",
+            "field_status": "SOURCE_PRESET_NATIVE_PAL_RUNTIME_PENDING",
+            "club_reuse_policy": "Same profile UID across national and club memberships; club binary unchanged."
           }
         },
         {
@@ -634,7 +794,7 @@
           "roster_source": "sr_may",
           "roster_status": "HISTORICAL_CALLUP_CANDIDATE",
           "shirt_number": 16,
-          "appearance_status": "RAW_PROFILE_RETAINED_NATIVE_VISUAL_REVIEW_PENDING",
+          "appearance_status": "INDIVIDUAL_NATIVE_CANDIDATE_RUNTIME_PENDING",
           "native_record_id": null,
           "weight_kg": 78,
           "preferred_foot": "R",
@@ -675,6 +835,45 @@
               "128",
               "4"
             ]
+          },
+          "game_appearance": {
+            "profile_id": "APPEARANCE:UID:62219051",
+            "fields": {
+              "hair": 19,
+              "hair_color": 0,
+              "facial_hair": 6,
+              "facial_color": 0,
+              "skin_shade": 0,
+              "body_type": null
+            },
+            "editor_display_codes": {
+              "hair": "h1",
+              "hair_color": "a",
+              "facial_hair": "g",
+              "facial_color": "a",
+              "skin_shade": "a",
+              "body_type": null
+            },
+            "values": [
+              19,
+              0,
+              6,
+              0,
+              0,
+              null
+            ],
+            "source_type": "NAMED_PHOTO_APPROXIMATION",
+            "source": "https://static.rtv.rs/slike/2025/08/29/fudbal-spisak.jpg",
+            "source_date": "2025-08-29",
+            "source_identity": {
+              "name": "Strahinja Eraković",
+              "fm_uid": "62219051"
+            },
+            "description": "Short dark hair with tapered sides and light beard/stubble; headshot only.",
+            "runtime_verified": false,
+            "body_status": "UNASSIGNED_PRESERVE_EXISTING",
+            "field_status": "APPROXIMATE_SELECTOR_VISUAL_REVIEW_PENDING",
+            "club_reuse_policy": "Same profile UID across national and club memberships; club binary unchanged."
           }
         },
         {
@@ -757,7 +956,7 @@
           "roster_source": "sr_march",
           "roster_status": "HISTORICAL_CALLUP_CANDIDATE",
           "shirt_number": 13,
-          "appearance_status": "RAW_PROFILE_RETAINED_NATIVE_VISUAL_REVIEW_PENDING",
+          "appearance_status": "INDIVIDUAL_NATIVE_CANDIDATE_RUNTIME_PENDING",
           "native_record_id": null,
           "weight_kg": 83,
           "preferred_foot": "R",
@@ -798,6 +997,46 @@
               "130",
               "5"
             ]
+          },
+          "game_appearance": {
+            "profile_id": "APPEARANCE:UID:28070894",
+            "fields": {
+              "hair": 19,
+              "hair_color": 0,
+              "facial_hair": 2,
+              "facial_color": 1,
+              "skin_shade": 0,
+              "body_type": 3
+            },
+            "editor_display_codes": {
+              "hair": "h1",
+              "hair_color": "a",
+              "facial_hair": "c",
+              "facial_color": "b",
+              "skin_shade": "a",
+              "body_type": "d"
+            },
+            "values": [
+              19,
+              0,
+              2,
+              1,
+              0,
+              3
+            ],
+            "source_type": "WE2002_EDITOR_PRESET_NAME_DOB_MATCH",
+            "source": "https://github.com/zetaprog/Easy-Mcr-Winning-Eleven-2002-PS1/blob/30af1fe59cf96beee3b066f6cdfcb1b6f3df37cc/fifatomcr/bin/Debug/net8.0-windows10.0.17763.0/mydatabase.db",
+            "source_date": "source commit 2026-05; individual appearance date unknown",
+            "source_identity": {
+              "we_id": 221354,
+              "name": "M. Veljković",
+              "dob": "1995-09-26"
+            },
+            "description": "Imported source model selector codes, historical model not guaranteed exact on 2026-06-11.",
+            "runtime_verified": false,
+            "body_status": "MODEL_CANDIDATE",
+            "field_status": "SOURCE_PRESET_NATIVE_PAL_RUNTIME_PENDING",
+            "club_reuse_policy": "Same profile UID across national and club memberships; club binary unchanged."
           }
         },
         {
@@ -880,7 +1119,7 @@
           "roster_source": "sr_may",
           "roster_status": "HISTORICAL_CALLUP_CANDIDATE",
           "shirt_number": 17,
-          "appearance_status": "RAW_PROFILE_RETAINED_NATIVE_VISUAL_REVIEW_PENDING",
+          "appearance_status": "INDIVIDUAL_NATIVE_CANDIDATE_RUNTIME_PENDING",
           "native_record_id": null,
           "weight_kg": 72,
           "preferred_foot": "R",
@@ -921,6 +1160,46 @@
               "118",
               "4"
             ]
+          },
+          "game_appearance": {
+            "profile_id": "APPEARANCE:UID:2000178777",
+            "fields": {
+              "hair": 20,
+              "hair_color": 1,
+              "facial_hair": 0,
+              "facial_color": 0,
+              "skin_shade": 0,
+              "body_type": 1
+            },
+            "editor_display_codes": {
+              "hair": "i1",
+              "hair_color": "b",
+              "facial_hair": "a",
+              "facial_color": "a",
+              "skin_shade": "a",
+              "body_type": "b"
+            },
+            "values": [
+              20,
+              1,
+              0,
+              0,
+              0,
+              1
+            ],
+            "source_type": "WE2002_EDITOR_PRESET_NAME_DOB_MATCH",
+            "source": "https://github.com/zetaprog/Easy-Mcr-Winning-Eleven-2002-PS1/blob/30af1fe59cf96beee3b066f6cdfcb1b6f3df37cc/fifatomcr/bin/Debug/net8.0-windows10.0.17763.0/mydatabase.db",
+            "source_date": "source commit 2026-05; individual appearance date unknown",
+            "source_identity": {
+              "we_id": 74207,
+              "name": "Kosta Nedeljković",
+              "dob": "2005-12-16"
+            },
+            "description": "Imported source model selector codes, historical model not guaranteed exact on 2026-06-11.",
+            "runtime_verified": false,
+            "body_status": "MODEL_CANDIDATE",
+            "field_status": "SOURCE_PRESET_NATIVE_PAL_RUNTIME_PENDING",
+            "club_reuse_policy": "Same profile UID across national and club memberships; club binary unchanged."
           }
         },
         {
@@ -1003,7 +1282,7 @@
           "roster_source": "sr_march",
           "roster_status": "HISTORICAL_CALLUP_CANDIDATE",
           "shirt_number": 2,
-          "appearance_status": "RAW_PROFILE_RETAINED_NATIVE_VISUAL_REVIEW_PENDING",
+          "appearance_status": "INDIVIDUAL_NATIVE_CANDIDATE_RUNTIME_PENDING",
           "native_record_id": null,
           "weight_kg": 71,
           "preferred_foot": "L",
@@ -1044,6 +1323,46 @@
               "114",
               "4"
             ]
+          },
+          "game_appearance": {
+            "profile_id": "APPEARANCE:UID:62192744",
+            "fields": {
+              "hair": 27,
+              "hair_color": 1,
+              "facial_hair": 5,
+              "facial_color": 1,
+              "skin_shade": 0,
+              "body_type": 1
+            },
+            "editor_display_codes": {
+              "hair": "l3",
+              "hair_color": "b",
+              "facial_hair": "f",
+              "facial_color": "b",
+              "skin_shade": "a",
+              "body_type": "b"
+            },
+            "values": [
+              27,
+              1,
+              5,
+              1,
+              0,
+              1
+            ],
+            "source_type": "WE2002_EDITOR_PRESET_NAME_DOB_MATCH",
+            "source": "https://github.com/zetaprog/Easy-Mcr-Winning-Eleven-2002-PS1/blob/30af1fe59cf96beee3b066f6cdfcb1b6f3df37cc/fifatomcr/bin/Debug/net8.0-windows10.0.17763.0/mydatabase.db",
+            "source_date": "source commit 2026-05; individual appearance date unknown",
+            "source_identity": {
+              "we_id": 252573,
+              "name": "A. Terzić",
+              "dob": "1999-08-17"
+            },
+            "description": "Imported source model selector codes, historical model not guaranteed exact on 2026-06-11.",
+            "runtime_verified": false,
+            "body_status": "MODEL_CANDIDATE",
+            "field_status": "SOURCE_PRESET_NATIVE_PAL_RUNTIME_PENDING",
+            "club_reuse_policy": "Same profile UID across national and club memberships; club binary unchanged."
           }
         },
         {
@@ -1126,7 +1445,7 @@
           "roster_source": "sr_may",
           "roster_status": "HISTORICAL_CALLUP_CANDIDATE",
           "shirt_number": 15,
-          "appearance_status": "RAW_PROFILE_RETAINED_NATIVE_VISUAL_REVIEW_PENDING",
+          "appearance_status": "INDIVIDUAL_NATIVE_CANDIDATE_RUNTIME_PENDING",
           "native_record_id": null,
           "weight_kg": 66,
           "preferred_foot": "L",
@@ -1167,6 +1486,45 @@
               "84",
               "4"
             ]
+          },
+          "game_appearance": {
+            "profile_id": "APPEARANCE:UID:2000373378",
+            "fields": {
+              "hair": 19,
+              "hair_color": 0,
+              "facial_hair": 0,
+              "facial_color": 0,
+              "skin_shade": 1,
+              "body_type": 1
+            },
+            "editor_display_codes": {
+              "hair": "h1",
+              "hair_color": "a",
+              "facial_hair": "a",
+              "facial_color": "a",
+              "skin_shade": "b",
+              "body_type": "b"
+            },
+            "values": [
+              19,
+              0,
+              0,
+              0,
+              1,
+              1
+            ],
+            "source_type": "NAMED_PHOTO_APPROXIMATION",
+            "source": "https://cdn-img.zerozero.pt/img/jogadores/new/69/98/1196998_adem_avdic_20251215190902.jpg",
+            "source_date": "2025-12-15",
+            "source_identity": {
+              "name": "Adem Avdić",
+              "fm_uid": "2000373378"
+            },
+            "description": "Dark curly fringe, no prominent facial hair, slim build; nearest short curly/swept template.",
+            "runtime_verified": false,
+            "body_status": "MODEL_CANDIDATE",
+            "field_status": "APPROXIMATE_SELECTOR_VISUAL_REVIEW_PENDING",
+            "club_reuse_policy": "Same profile UID across national and club memberships; club binary unchanged."
           }
         },
         {
@@ -1267,7 +1625,7 @@
           "roster_source": "sr_may",
           "roster_status": "HISTORICAL_CALLUP_CANDIDATE",
           "shirt_number": 25,
-          "appearance_status": "RAW_PROFILE_RETAINED_NATIVE_VISUAL_REVIEW_PENDING",
+          "appearance_status": "INDIVIDUAL_NATIVE_CANDIDATE_RUNTIME_PENDING",
           "native_record_id": null,
           "weight_kg": 82,
           "preferred_foot": "R",
@@ -1308,6 +1666,46 @@
               "113",
               "1"
             ]
+          },
+          "game_appearance": {
+            "profile_id": "APPEARANCE:UID:2000098012",
+            "fields": {
+              "hair": 19,
+              "hair_color": 0,
+              "facial_hair": 0,
+              "facial_color": 1,
+              "skin_shade": 0,
+              "body_type": 2
+            },
+            "editor_display_codes": {
+              "hair": "h1",
+              "hair_color": "a",
+              "facial_hair": "a",
+              "facial_color": "b",
+              "skin_shade": "a",
+              "body_type": "c"
+            },
+            "values": [
+              19,
+              0,
+              0,
+              1,
+              0,
+              2
+            ],
+            "source_type": "WE2002_EDITOR_PRESET_NAME_DOB_MATCH",
+            "source": "https://github.com/zetaprog/Easy-Mcr-Winning-Eleven-2002-PS1/blob/30af1fe59cf96beee3b066f6cdfcb1b6f3df37cc/fifatomcr/bin/Debug/net8.0-windows10.0.17763.0/mydatabase.db",
+            "source_date": "source commit 2026-05; individual appearance date unknown",
+            "source_identity": {
+              "we_id": 278318,
+              "name": "Aleksandar Stanković",
+              "dob": "2005-08-03"
+            },
+            "description": "Imported source model selector codes, historical model not guaranteed exact on 2026-06-11.",
+            "runtime_verified": false,
+            "body_status": "MODEL_CANDIDATE",
+            "field_status": "SOURCE_PRESET_NATIVE_PAL_RUNTIME_PENDING",
+            "club_reuse_policy": "Same profile UID across national and club memberships; club binary unchanged."
           }
         },
         {
@@ -1390,7 +1788,7 @@
           "roster_source": "sr_march",
           "roster_status": "HISTORICAL_CALLUP_CANDIDATE",
           "shirt_number": 10,
-          "appearance_status": "RAW_PROFILE_RETAINED_NATIVE_VISUAL_REVIEW_PENDING",
+          "appearance_status": "INDIVIDUAL_NATIVE_CANDIDATE_RUNTIME_PENDING",
           "native_record_id": null,
           "weight_kg": 77,
           "preferred_foot": "R",
@@ -1431,6 +1829,46 @@
               "137",
               "3"
             ]
+          },
+          "game_appearance": {
+            "profile_id": "APPEARANCE:UID:62124117",
+            "fields": {
+              "hair": 20,
+              "hair_color": 1,
+              "facial_hair": 4,
+              "facial_color": 0,
+              "skin_shade": 1,
+              "body_type": 2
+            },
+            "editor_display_codes": {
+              "hair": "i1",
+              "hair_color": "b",
+              "facial_hair": "e",
+              "facial_color": "a",
+              "skin_shade": "b",
+              "body_type": "c"
+            },
+            "values": [
+              20,
+              1,
+              4,
+              0,
+              1,
+              2
+            ],
+            "source_type": "WE2002_EDITOR_PRESET_NAME_DOB_MATCH",
+            "source": "https://github.com/zetaprog/Easy-Mcr-Winning-Eleven-2002-PS1/blob/30af1fe59cf96beee3b066f6cdfcb1b6f3df37cc/fifatomcr/bin/Debug/net8.0-windows10.0.17763.0/mydatabase.db",
+            "source_date": "source commit 2026-05; individual appearance date unknown",
+            "source_identity": {
+              "we_id": 236699,
+              "name": "Saša Lukić",
+              "dob": "1996-08-13"
+            },
+            "description": "Imported source model selector codes, historical model not guaranteed exact on 2026-06-11.",
+            "runtime_verified": false,
+            "body_status": "MODEL_CANDIDATE",
+            "field_status": "SOURCE_PRESET_NATIVE_PAL_RUNTIME_PENDING",
+            "club_reuse_policy": "Same profile UID across national and club memberships; club binary unchanged."
           }
         },
         {
@@ -1513,7 +1951,7 @@
           "roster_source": "sr_march",
           "roster_status": "HISTORICAL_CALLUP_CANDIDATE",
           "shirt_number": 20,
-          "appearance_status": "RAW_PROFILE_RETAINED_NATIVE_VISUAL_REVIEW_PENDING",
+          "appearance_status": "INDIVIDUAL_NATIVE_CANDIDATE_RUNTIME_PENDING",
           "native_record_id": null,
           "weight_kg": 83,
           "preferred_foot": "R",
@@ -1554,6 +1992,46 @@
               "151",
               "2"
             ]
+          },
+          "game_appearance": {
+            "profile_id": "APPEARANCE:UID:62127037",
+            "fields": {
+              "hair": 14,
+              "hair_color": 2,
+              "facial_hair": 5,
+              "facial_color": 2,
+              "skin_shade": 0,
+              "body_type": 5
+            },
+            "editor_display_codes": {
+              "hair": "e2",
+              "hair_color": "c",
+              "facial_hair": "f",
+              "facial_color": "c",
+              "skin_shade": "a",
+              "body_type": "f"
+            },
+            "values": [
+              14,
+              2,
+              5,
+              2,
+              0,
+              5
+            ],
+            "source_type": "WE2002_EDITOR_PRESET_NAME_DOB_MATCH",
+            "source": "https://github.com/zetaprog/Easy-Mcr-Winning-Eleven-2002-PS1/blob/30af1fe59cf96beee3b066f6cdfcb1b6f3df37cc/fifatomcr/bin/Debug/net8.0-windows10.0.17763.0/mydatabase.db",
+            "source_date": "source commit 2026-05; individual appearance date unknown",
+            "source_identity": {
+              "we_id": 223848,
+              "name": "Sergej Milinković-Savić",
+              "dob": "1995-02-27"
+            },
+            "description": "Imported source model selector codes, historical model not guaranteed exact on 2026-06-11.",
+            "runtime_verified": false,
+            "body_status": "MODEL_CANDIDATE",
+            "field_status": "SOURCE_PRESET_NATIVE_PAL_RUNTIME_PENDING",
+            "club_reuse_policy": "Same profile UID across national and club memberships; club binary unchanged."
           }
         },
         {
@@ -1641,7 +2119,7 @@
           "roster_source": "sr_march",
           "roster_status": "HISTORICAL_CALLUP_CANDIDATE",
           "shirt_number": 11,
-          "appearance_status": "RAW_PROFILE_RETAINED_NATIVE_VISUAL_REVIEW_PENDING",
+          "appearance_status": "INDIVIDUAL_NATIVE_CANDIDATE_RUNTIME_PENDING",
           "native_record_id": null,
           "weight_kg": 84,
           "preferred_foot": "L",
@@ -1682,6 +2160,46 @@
               "126",
               "6"
             ]
+          },
+          "game_appearance": {
+            "profile_id": "APPEARANCE:UID:62070416",
+            "fields": {
+              "hair": 14,
+              "hair_color": 0,
+              "facial_hair": 5,
+              "facial_color": 2,
+              "skin_shade": 0,
+              "body_type": 3
+            },
+            "editor_display_codes": {
+              "hair": "e2",
+              "hair_color": "a",
+              "facial_hair": "f",
+              "facial_color": "c",
+              "skin_shade": "a",
+              "body_type": "d"
+            },
+            "values": [
+              14,
+              0,
+              5,
+              2,
+              0,
+              3
+            ],
+            "source_type": "WE2002_EDITOR_PRESET_NAME_DOB_MATCH",
+            "source": "https://github.com/zetaprog/Easy-Mcr-Winning-Eleven-2002-PS1/blob/30af1fe59cf96beee3b066f6cdfcb1b6f3df37cc/fifatomcr/bin/Debug/net8.0-windows10.0.17763.0/mydatabase.db",
+            "source_date": "source commit 2026-05; individual appearance date unknown",
+            "source_identity": {
+              "we_id": 208574,
+              "name": "Filip Kostić",
+              "dob": "1992-11-01"
+            },
+            "description": "Imported source model selector codes, historical model not guaranteed exact on 2026-06-11.",
+            "runtime_verified": false,
+            "body_status": "MODEL_CANDIDATE",
+            "field_status": "SOURCE_PRESET_NATIVE_PAL_RUNTIME_PENDING",
+            "club_reuse_policy": "Same profile UID across national and club memberships; club binary unchanged."
           }
         },
         {
@@ -1764,7 +2282,7 @@
           "roster_source": "sr_may",
           "roster_status": "HISTORICAL_CALLUP_CANDIDATE",
           "shirt_number": 14,
-          "appearance_status": "RAW_PROFILE_RETAINED_NATIVE_VISUAL_REVIEW_PENDING",
+          "appearance_status": "INDIVIDUAL_NATIVE_CANDIDATE_RUNTIME_PENDING",
           "native_record_id": null,
           "weight_kg": 63,
           "preferred_foot": "L",
@@ -1805,6 +2323,46 @@
               "136",
               "4"
             ]
+          },
+          "game_appearance": {
+            "profile_id": "APPEARANCE:UID:62082823",
+            "fields": {
+              "hair": 14,
+              "hair_color": 1,
+              "facial_hair": 5,
+              "facial_color": 1,
+              "skin_shade": 0,
+              "body_type": 3
+            },
+            "editor_display_codes": {
+              "hair": "e2",
+              "hair_color": "b",
+              "facial_hair": "f",
+              "facial_color": "b",
+              "skin_shade": "a",
+              "body_type": "d"
+            },
+            "values": [
+              14,
+              1,
+              5,
+              1,
+              0,
+              3
+            ],
+            "source_type": "WE2002_EDITOR_PRESET_NAME_DOB_MATCH",
+            "source": "https://github.com/zetaprog/Easy-Mcr-Winning-Eleven-2002-PS1/blob/30af1fe59cf96beee3b066f6cdfcb1b6f3df37cc/fifatomcr/bin/Debug/net8.0-windows10.0.17763.0/mydatabase.db",
+            "source_date": "source commit 2026-05; individual appearance date unknown",
+            "source_identity": {
+              "we_id": 220746,
+              "name": "A. Živković",
+              "dob": "1996-07-11"
+            },
+            "description": "Imported source model selector codes, historical model not guaranteed exact on 2026-06-11.",
+            "runtime_verified": false,
+            "body_status": "MODEL_CANDIDATE",
+            "field_status": "SOURCE_PRESET_NATIVE_PAL_RUNTIME_PENDING",
+            "club_reuse_policy": "Same profile UID across national and club memberships; club binary unchanged."
           }
         },
         {
@@ -1905,7 +2463,7 @@
           "roster_source": "sr_march",
           "roster_status": "HISTORICAL_CALLUP_CANDIDATE",
           "shirt_number": 22,
-          "appearance_status": "RAW_PROFILE_RETAINED_NATIVE_VISUAL_REVIEW_PENDING",
+          "appearance_status": "INDIVIDUAL_NATIVE_CANDIDATE_RUNTIME_PENDING",
           "native_record_id": null,
           "weight_kg": 70,
           "preferred_foot": "L",
@@ -1946,6 +2504,46 @@
               "141",
               "3"
             ]
+          },
+          "game_appearance": {
+            "profile_id": "APPEARANCE:UID:91182849",
+            "fields": {
+              "hair": 21,
+              "hair_color": 1,
+              "facial_hair": 6,
+              "facial_color": 1,
+              "skin_shade": 0,
+              "body_type": 1
+            },
+            "editor_display_codes": {
+              "hair": "i2",
+              "hair_color": "b",
+              "facial_hair": "g",
+              "facial_color": "b",
+              "skin_shade": "a",
+              "body_type": "b"
+            },
+            "values": [
+              21,
+              1,
+              6,
+              1,
+              0,
+              1
+            ],
+            "source_type": "WE2002_EDITOR_PRESET_NAME_DOB_MATCH",
+            "source": "https://github.com/zetaprog/Easy-Mcr-Winning-Eleven-2002-PS1/blob/30af1fe59cf96beee3b066f6cdfcb1b6f3df37cc/fifatomcr/bin/Debug/net8.0-windows10.0.17763.0/mydatabase.db",
+            "source_date": "source commit 2026-05; individual appearance date unknown",
+            "source_identity": {
+              "we_id": 256115,
+              "name": "Lazar Samardžić",
+              "dob": "2002-02-24"
+            },
+            "description": "Imported source model selector codes, historical model not guaranteed exact on 2026-06-11.",
+            "runtime_verified": false,
+            "body_status": "MODEL_CANDIDATE",
+            "field_status": "SOURCE_PRESET_NATIVE_PAL_RUNTIME_PENDING",
+            "club_reuse_policy": "Same profile UID across national and club memberships; club binary unchanged."
           }
         },
         {
@@ -2028,7 +2626,7 @@
           "roster_source": "sr_may",
           "roster_status": "HISTORICAL_CALLUP_CANDIDATE",
           "shirt_number": 26,
-          "appearance_status": "RAW_PROFILE_RETAINED_NATIVE_VISUAL_REVIEW_PENDING",
+          "appearance_status": "INDIVIDUAL_NATIVE_CANDIDATE_RUNTIME_PENDING",
           "native_record_id": null,
           "weight_kg": 67,
           "preferred_foot": "R",
@@ -2069,6 +2667,46 @@
               "131",
               "6"
             ]
+          },
+          "game_appearance": {
+            "profile_id": "APPEARANCE:UID:62182264",
+            "fields": {
+              "hair": 25,
+              "hair_color": 0,
+              "facial_hair": 2,
+              "facial_color": 1,
+              "skin_shade": 1,
+              "body_type": 1
+            },
+            "editor_display_codes": {
+              "hair": "l1",
+              "hair_color": "a",
+              "facial_hair": "c",
+              "facial_color": "b",
+              "skin_shade": "b",
+              "body_type": "b"
+            },
+            "values": [
+              25,
+              0,
+              2,
+              1,
+              1,
+              1
+            ],
+            "source_type": "WE2002_EDITOR_PRESET_NAME_DOB_MATCH",
+            "source": "https://github.com/zetaprog/Easy-Mcr-Winning-Eleven-2002-PS1/blob/30af1fe59cf96beee3b066f6cdfcb1b6f3df37cc/fifatomcr/bin/Debug/net8.0-windows10.0.17763.0/mydatabase.db",
+            "source_date": "source commit 2026-05; individual appearance date unknown",
+            "source_identity": {
+              "we_id": 261307,
+              "name": "Veljko Birmančević",
+              "dob": "1998-03-05"
+            },
+            "description": "Imported source model selector codes, historical model not guaranteed exact on 2026-06-11.",
+            "runtime_verified": false,
+            "body_status": "MODEL_CANDIDATE",
+            "field_status": "SOURCE_PRESET_NATIVE_PAL_RUNTIME_PENDING",
+            "club_reuse_policy": "Same profile UID across national and club memberships; club binary unchanged."
           }
         },
         {
@@ -2151,7 +2789,7 @@
           "roster_source": "sr_march",
           "roster_status": "HISTORICAL_CALLUP_CANDIDATE",
           "shirt_number": 6,
-          "appearance_status": "RAW_PROFILE_RETAINED_NATIVE_VISUAL_REVIEW_PENDING",
+          "appearance_status": "INDIVIDUAL_NATIVE_CANDIDATE_RUNTIME_PENDING",
           "native_record_id": null,
           "weight_kg": 79,
           "preferred_foot": "R",
@@ -2192,6 +2830,46 @@
               "134",
               "2"
             ]
+          },
+          "game_appearance": {
+            "profile_id": "APPEARANCE:UID:62013805",
+            "fields": {
+              "hair": 19,
+              "hair_color": 1,
+              "facial_hair": 5,
+              "facial_color": 1,
+              "skin_shade": 0,
+              "body_type": 2
+            },
+            "editor_display_codes": {
+              "hair": "h1",
+              "hair_color": "b",
+              "facial_hair": "f",
+              "facial_color": "b",
+              "skin_shade": "a",
+              "body_type": "c"
+            },
+            "values": [
+              19,
+              1,
+              5,
+              1,
+              0,
+              2
+            ],
+            "source_type": "WE2002_EDITOR_PRESET_NAME_DOB_MATCH",
+            "source": "https://github.com/zetaprog/Easy-Mcr-Winning-Eleven-2002-PS1/blob/30af1fe59cf96beee3b066f6cdfcb1b6f3df37cc/fifatomcr/bin/Debug/net8.0-windows10.0.17763.0/mydatabase.db",
+            "source_date": "source commit 2026-05; individual appearance date unknown",
+            "source_identity": {
+              "we_id": 193198,
+              "name": "Nemanja Gudelj",
+              "dob": "1991-11-16"
+            },
+            "description": "Imported source model selector codes, historical model not guaranteed exact on 2026-06-11.",
+            "runtime_verified": false,
+            "body_status": "MODEL_CANDIDATE",
+            "field_status": "SOURCE_PRESET_NATIVE_PAL_RUNTIME_PENDING",
+            "club_reuse_policy": "Same profile UID across national and club memberships; club binary unchanged."
           }
         },
         {
@@ -2279,7 +2957,7 @@
           "roster_source": "sr_vlahovic",
           "roster_status": "EDITORIAL_RECALL_NOT_LATEST_CALLUP",
           "shirt_number": 7,
-          "appearance_status": "RAW_PROFILE_RETAINED_NATIVE_VISUAL_REVIEW_PENDING",
+          "appearance_status": "INDIVIDUAL_NATIVE_CANDIDATE_RUNTIME_PENDING",
           "native_record_id": null,
           "weight_kg": 88,
           "preferred_foot": "L",
@@ -2320,6 +2998,46 @@
               "153",
               "4"
             ]
+          },
+          "game_appearance": {
+            "profile_id": "APPEARANCE:UID:62182055",
+            "fields": {
+              "hair": 27,
+              "hair_color": 1,
+              "facial_hair": 0,
+              "facial_color": 0,
+              "skin_shade": 0,
+              "body_type": 4
+            },
+            "editor_display_codes": {
+              "hair": "l3",
+              "hair_color": "b",
+              "facial_hair": "a",
+              "facial_color": "a",
+              "skin_shade": "a",
+              "body_type": "e"
+            },
+            "values": [
+              27,
+              1,
+              0,
+              0,
+              0,
+              4
+            ],
+            "source_type": "WE2002_EDITOR_PRESET_NAME_DOB_MATCH",
+            "source": "https://github.com/zetaprog/Easy-Mcr-Winning-Eleven-2002-PS1/blob/30af1fe59cf96beee3b066f6cdfcb1b6f3df37cc/fifatomcr/bin/Debug/net8.0-windows10.0.17763.0/mydatabase.db",
+            "source_date": "source commit 2026-05; individual appearance date unknown",
+            "source_identity": {
+              "we_id": 246430,
+              "name": "Dušan Vlahović",
+              "dob": "2000-01-28"
+            },
+            "description": "Imported source model selector codes, historical model not guaranteed exact on 2026-06-11.",
+            "runtime_verified": false,
+            "body_status": "MODEL_CANDIDATE",
+            "field_status": "SOURCE_PRESET_NATIVE_PAL_RUNTIME_PENDING",
+            "club_reuse_policy": "Same profile UID across national and club memberships; club binary unchanged."
           }
         },
         {
@@ -2402,7 +3120,7 @@
           "roster_source": "sr_march",
           "roster_status": "HISTORICAL_CALLUP_CANDIDATE",
           "shirt_number": 9,
-          "appearance_status": "RAW_PROFILE_RETAINED_NATIVE_VISUAL_REVIEW_PENDING",
+          "appearance_status": "INDIVIDUAL_NATIVE_CANDIDATE_RUNTIME_PENDING",
           "native_record_id": null,
           "weight_kg": 82,
           "preferred_foot": "R",
@@ -2443,6 +3161,46 @@
               "148",
               "6"
             ]
+          },
+          "game_appearance": {
+            "profile_id": "APPEARANCE:UID:62096282",
+            "fields": {
+              "hair": 19,
+              "hair_color": 0,
+              "facial_hair": 5,
+              "facial_color": 0,
+              "skin_shade": 0,
+              "body_type": 4
+            },
+            "editor_display_codes": {
+              "hair": "h1",
+              "hair_color": "a",
+              "facial_hair": "f",
+              "facial_color": "a",
+              "skin_shade": "a",
+              "body_type": "e"
+            },
+            "values": [
+              19,
+              0,
+              5,
+              0,
+              0,
+              4
+            ],
+            "source_type": "WE2002_EDITOR_PRESET_NAME_DOB_MATCH",
+            "source": "https://github.com/zetaprog/Easy-Mcr-Winning-Eleven-2002-PS1/blob/30af1fe59cf96beee3b066f6cdfcb1b6f3df37cc/fifatomcr/bin/Debug/net8.0-windows10.0.17763.0/mydatabase.db",
+            "source_date": "source commit 2026-05; individual appearance date unknown",
+            "source_identity": {
+              "we_id": 215716,
+              "name": "A. Mitrović",
+              "dob": "1994-09-16"
+            },
+            "description": "Imported source model selector codes, historical model not guaranteed exact on 2026-06-11.",
+            "runtime_verified": false,
+            "body_status": "MODEL_CANDIDATE",
+            "field_status": "SOURCE_PRESET_NATIVE_PAL_RUNTIME_PENDING",
+            "club_reuse_policy": "Same profile UID across national and club memberships; club binary unchanged."
           }
         },
         {
@@ -2525,7 +3283,7 @@
           "roster_source": "sr_march",
           "roster_status": "HISTORICAL_CALLUP_CANDIDATE",
           "shirt_number": 8,
-          "appearance_status": "RAW_PROFILE_RETAINED_NATIVE_VISUAL_REVIEW_PENDING",
+          "appearance_status": "INDIVIDUAL_NATIVE_CANDIDATE_RUNTIME_PENDING",
           "native_record_id": null,
           "weight_kg": 79,
           "preferred_foot": "R",
@@ -2566,6 +3324,46 @@
               "134",
               "3"
             ]
+          },
+          "game_appearance": {
+            "profile_id": "APPEARANCE:UID:62113639",
+            "fields": {
+              "hair": 27,
+              "hair_color": 0,
+              "facial_hair": 6,
+              "facial_color": 1,
+              "skin_shade": 0,
+              "body_type": 3
+            },
+            "editor_display_codes": {
+              "hair": "l3",
+              "hair_color": "a",
+              "facial_hair": "g",
+              "facial_color": "b",
+              "skin_shade": "a",
+              "body_type": "d"
+            },
+            "values": [
+              27,
+              0,
+              6,
+              1,
+              0,
+              3
+            ],
+            "source_type": "WE2002_EDITOR_PRESET_NAME_DOB_MATCH",
+            "source": "https://github.com/zetaprog/Easy-Mcr-Winning-Eleven-2002-PS1/blob/30af1fe59cf96beee3b066f6cdfcb1b6f3df37cc/fifatomcr/bin/Debug/net8.0-windows10.0.17763.0/mydatabase.db",
+            "source_date": "source commit 2026-05; individual appearance date unknown",
+            "source_identity": {
+              "we_id": 232432,
+              "name": "L. Jović",
+              "dob": "1997-12-23"
+            },
+            "description": "Imported source model selector codes, historical model not guaranteed exact on 2026-06-11.",
+            "runtime_verified": false,
+            "body_status": "MODEL_CANDIDATE",
+            "field_status": "SOURCE_PRESET_NATIVE_PAL_RUNTIME_PENDING",
+            "club_reuse_policy": "Same profile UID across national and club memberships; club binary unchanged."
           }
         },
         {
@@ -2648,7 +3446,7 @@
           "roster_source": "sr_may",
           "roster_status": "HISTORICAL_CALLUP_CANDIDATE",
           "shirt_number": 18,
-          "appearance_status": "RAW_PROFILE_RETAINED_NATIVE_VISUAL_REVIEW_PENDING",
+          "appearance_status": "INDIVIDUAL_NATIVE_CANDIDATE_RUNTIME_PENDING",
           "native_record_id": null,
           "weight_kg": 80,
           "preferred_foot": "R",
@@ -2689,6 +3487,45 @@
               "106",
               "4"
             ]
+          },
+          "game_appearance": {
+            "profile_id": "APPEARANCE:UID:2000178782",
+            "fields": {
+              "hair": 27,
+              "hair_color": 1,
+              "facial_hair": 6,
+              "facial_color": 1,
+              "skin_shade": 0,
+              "body_type": null
+            },
+            "editor_display_codes": {
+              "hair": "l3",
+              "hair_color": "b",
+              "facial_hair": "g",
+              "facial_color": "b",
+              "skin_shade": "a",
+              "body_type": null
+            },
+            "values": [
+              27,
+              1,
+              6,
+              1,
+              0,
+              null
+            ],
+            "source_type": "NAMED_PHOTO_APPROXIMATION",
+            "source": "https://cdn.ligainsider.de/images/player/team/large/jovan-milosevic-werder-25-26-getty.jpg",
+            "source_date": "2025/26",
+            "source_identity": {
+              "name": "Jovan Milošević",
+              "fm_uid": "2000178782"
+            },
+            "description": "Brown straight fringe, dark stubble; cropped portrait cannot establish body preset.",
+            "runtime_verified": false,
+            "body_status": "UNASSIGNED_PRESERVE_EXISTING",
+            "field_status": "APPROXIMATE_SELECTOR_VISUAL_REVIEW_PENDING",
+            "club_reuse_policy": "Same profile UID across national and club memberships; club binary unchanged."
           }
         },
         {
@@ -2771,7 +3608,7 @@
           "roster_source": "sr_may",
           "roster_status": "HISTORICAL_CALLUP_CANDIDATE",
           "shirt_number": 19,
-          "appearance_status": "RAW_PROFILE_RETAINED_NATIVE_VISUAL_REVIEW_PENDING",
+          "appearance_status": "INDIVIDUAL_NATIVE_CANDIDATE_RUNTIME_PENDING",
           "native_record_id": null,
           "weight_kg": 79,
           "preferred_foot": "R",
@@ -2812,6 +3649,45 @@
               "122",
               "3"
             ]
+          },
+          "game_appearance": {
+            "profile_id": "APPEARANCE:UID:2000120254",
+            "fields": {
+              "hair": 19,
+              "hair_color": 1,
+              "facial_hair": 2,
+              "facial_color": 0,
+              "skin_shade": 1,
+              "body_type": null
+            },
+            "editor_display_codes": {
+              "hair": "h1",
+              "hair_color": "b",
+              "facial_hair": "c",
+              "facial_color": "a",
+              "skin_shade": "b",
+              "body_type": null
+            },
+            "values": [
+              19,
+              1,
+              2,
+              0,
+              1,
+              null
+            ],
+            "source_type": "NAMED_PHOTO_APPROXIMATION",
+            "source": "https://www.playmakerstats.com/img/jogadores/new/73/68/997368_mihailo_ivanovic_20251127144410.png",
+            "source_date": "2025-11-27",
+            "source_identity": {
+              "name": "Mihailo Ivanović",
+              "fm_uid": "2000120254"
+            },
+            "description": "Brown wavy fringe, dark moustache and goatee; headshot only.",
+            "runtime_verified": false,
+            "body_status": "UNASSIGNED_PRESERVE_EXISTING",
+            "field_status": "APPROXIMATE_SELECTOR_VISUAL_REVIEW_PENDING",
+            "club_reuse_policy": "Same profile UID across national and club memberships; club binary unchanged."
           }
         }
       ]
@@ -2905,7 +3781,7 @@
           "roster_source": "cm_march2",
           "roster_status": "HISTORICAL_CALLUP_CANDIDATE",
           "shirt_number": 16,
-          "appearance_status": "RAW_PROFILE_RETAINED_NATIVE_VISUAL_REVIEW_PENDING",
+          "appearance_status": "INDIVIDUAL_NATIVE_CANDIDATE_RUNTIME_PENDING",
           "native_record_id": null,
           "weight_kg": 82,
           "preferred_foot": "R",
@@ -2946,6 +3822,45 @@
               "112",
               "14"
             ]
+          },
+          "game_appearance": {
+            "profile_id": "APPEARANCE:UID:85045654",
+            "fields": {
+              "hair": 21,
+              "hair_color": 0,
+              "facial_hair": 5,
+              "facial_color": 0,
+              "skin_shade": 2,
+              "body_type": 3
+            },
+            "editor_display_codes": {
+              "hair": "i2",
+              "hair_color": "a",
+              "facial_hair": "f",
+              "facial_color": "a",
+              "skin_shade": "c",
+              "body_type": "d"
+            },
+            "values": [
+              21,
+              0,
+              5,
+              0,
+              2,
+              3
+            ],
+            "source_type": "NAMED_PHOTO_APPROXIMATION",
+            "source": "https://lpf.ro/files/jucator/68740a93cfdafEpassy%20Devis.png",
+            "source_date": "2025/26",
+            "source_identity": {
+              "name": "Devis Epassy",
+              "fm_uid": "85045654"
+            },
+            "description": "Very short dark hair and full dark beard; athletic shoulders.",
+            "runtime_verified": false,
+            "body_status": "MODEL_CANDIDATE",
+            "field_status": "APPROXIMATE_SELECTOR_VISUAL_REVIEW_PENDING",
+            "club_reuse_policy": "Same profile UID across national and club memberships; club binary unchanged."
           }
         },
         {
@@ -3028,7 +3943,7 @@
           "roster_source": "cm_afcon",
           "roster_status": "HISTORICAL_CALLUP_CANDIDATE",
           "shirt_number": 25,
-          "appearance_status": "RAW_PROFILE_RETAINED_NATIVE_VISUAL_REVIEW_PENDING",
+          "appearance_status": "INDIVIDUAL_NATIVE_CANDIDATE_RUNTIME_PENDING",
           "native_record_id": null,
           "weight_kg": 76,
           "preferred_foot": "R",
@@ -3069,6 +3984,45 @@
               "95",
               "16"
             ]
+          },
+          "game_appearance": {
+            "profile_id": "APPEARANCE:UID:73200889",
+            "fields": {
+              "hair": 20,
+              "hair_color": 0,
+              "facial_hair": 6,
+              "facial_color": 0,
+              "skin_shade": 3,
+              "body_type": null
+            },
+            "editor_display_codes": {
+              "hair": "i1",
+              "hair_color": "a",
+              "facial_hair": "g",
+              "facial_color": "a",
+              "skin_shade": "d",
+              "body_type": null
+            },
+            "values": [
+              20,
+              0,
+              6,
+              0,
+              3,
+              null
+            ],
+            "source_type": "NAMED_PHOTO_APPROXIMATION",
+            "source": "https://www.gettyimages.com/",
+            "source_date": "2022 FIFA World Cup Cameroon Portraits; Simon Ngapandouetnbu",
+            "source_identity": {
+              "name": "Simon Ngapandouetnbu",
+              "fm_uid": "73200889"
+            },
+            "description": "Short dark cropped hair with chin beard; historical reference, body under goalkeeper kit not assigned.",
+            "runtime_verified": false,
+            "body_status": "UNASSIGNED_PRESERVE_EXISTING",
+            "field_status": "APPROXIMATE_SELECTOR_VISUAL_REVIEW_PENDING",
+            "club_reuse_policy": "Same profile UID across national and club memberships; club binary unchanged."
           }
         },
         {
@@ -3151,7 +4105,7 @@
           "roster_source": "cm_march",
           "roster_status": "HISTORICAL_CALLUP_CANDIDATE",
           "shirt_number": 2,
-          "appearance_status": "RAW_PROFILE_RETAINED_NATIVE_VISUAL_REVIEW_PENDING",
+          "appearance_status": "INDIVIDUAL_NATIVE_CANDIDATE_RUNTIME_PENDING",
           "native_record_id": null,
           "weight_kg": 70,
           "preferred_foot": "R",
@@ -3192,6 +4146,45 @@
               "114",
               "17"
             ]
+          },
+          "game_appearance": {
+            "profile_id": "APPEARANCE:UID:18115949",
+            "fields": {
+              "hair": 20,
+              "hair_color": 0,
+              "facial_hair": 2,
+              "facial_color": 0,
+              "skin_shade": 3,
+              "body_type": 2
+            },
+            "editor_display_codes": {
+              "hair": "i1",
+              "hair_color": "a",
+              "facial_hair": "c",
+              "facial_color": "a",
+              "skin_shade": "d",
+              "body_type": "c"
+            },
+            "values": [
+              20,
+              0,
+              2,
+              0,
+              3,
+              2
+            ],
+            "source_type": "NAMED_PHOTO_APPROXIMATION",
+            "source": "https://www.wolves.co.uk/media/ndner5zm/jackson-tchatchoua.png?quality=80&v=1dc10e8d55be9e0&width=800",
+            "source_date": "2025/26 club portrait",
+            "source_identity": {
+              "name": "Jackson Tchatchoua",
+              "fm_uid": "18115949"
+            },
+            "description": "Close dark crop and small moustache/goatee; athletic build.",
+            "runtime_verified": false,
+            "body_status": "MODEL_CANDIDATE",
+            "field_status": "APPROXIMATE_SELECTOR_VISUAL_REVIEW_PENDING",
+            "club_reuse_policy": "Same profile UID across national and club memberships; club binary unchanged."
           }
         },
         {
@@ -3274,7 +4267,7 @@
           "roster_source": "cm_march2",
           "roster_status": "HISTORICAL_CALLUP_CANDIDATE",
           "shirt_number": 17,
-          "appearance_status": "RAW_PROFILE_RETAINED_NATIVE_VISUAL_REVIEW_PENDING",
+          "appearance_status": "INDIVIDUAL_NATIVE_CANDIDATE_RUNTIME_PENDING",
           "native_record_id": null,
           "weight_kg": 84,
           "preferred_foot": "L",
@@ -3315,6 +4308,45 @@
               "106",
               "13"
             ]
+          },
+          "game_appearance": {
+            "profile_id": "APPEARANCE:UID:2000097350",
+            "fields": {
+              "hair": 19,
+              "hair_color": 0,
+              "facial_hair": 2,
+              "facial_color": 0,
+              "skin_shade": 2,
+              "body_type": 1
+            },
+            "editor_display_codes": {
+              "hair": "h1",
+              "hair_color": "a",
+              "facial_hair": "c",
+              "facial_color": "a",
+              "skin_shade": "c",
+              "body_type": "b"
+            },
+            "values": [
+              19,
+              0,
+              2,
+              0,
+              2,
+              1
+            ],
+            "source_type": "NAMED_PHOTO_APPROXIMATION",
+            "source": "https://www.kaagent.be/_media/players/image/1758641205/fit/1000/0/7202/kotto.png",
+            "source_date": "2025-09-23",
+            "source_identity": {
+              "name": "Samuel Junior Kotto",
+              "fm_uid": "2000097350"
+            },
+            "description": "Short tight textured hair, light tips, small goatee; single hair palette cannot render tips.",
+            "runtime_verified": false,
+            "body_status": "MODEL_CANDIDATE",
+            "field_status": "APPROXIMATE_SELECTOR_VISUAL_REVIEW_PENDING",
+            "club_reuse_policy": "Same profile UID across national and club memberships; club binary unchanged."
           }
         },
         {
@@ -3397,7 +4429,7 @@
           "roster_source": "cm_march",
           "roster_status": "HISTORICAL_CALLUP_CANDIDATE",
           "shirt_number": 4,
-          "appearance_status": "RAW_PROFILE_RETAINED_NATIVE_VISUAL_REVIEW_PENDING",
+          "appearance_status": "INDIVIDUAL_NATIVE_CANDIDATE_RUNTIME_PENDING",
           "native_record_id": null,
           "weight_kg": 80,
           "preferred_foot": "R",
@@ -3438,6 +4470,45 @@
               "113",
               "15"
             ]
+          },
+          "game_appearance": {
+            "profile_id": "APPEARANCE:UID:2000063317",
+            "fields": {
+              "hair": 20,
+              "hair_color": 0,
+              "facial_hair": 0,
+              "facial_color": 0,
+              "skin_shade": 3,
+              "body_type": null
+            },
+            "editor_display_codes": {
+              "hair": "i1",
+              "hair_color": "a",
+              "facial_hair": "a",
+              "facial_color": "a",
+              "skin_shade": "d",
+              "body_type": null
+            },
+            "values": [
+              20,
+              0,
+              0,
+              0,
+              3,
+              null
+            ],
+            "source_type": "NAMED_PHOTO_APPROXIMATION",
+            "source": "https://pbs.twimg.com/media/GWKAIyJWMAEXcWG.jpg",
+            "source_date": "2024-08-29",
+            "source_identity": {
+              "name": "Kevin Keben",
+              "fm_uid": "2000063317"
+            },
+            "description": "Short dark close crop; no prominent facial hair. Body not assigned from tightly framed photo.",
+            "runtime_verified": false,
+            "body_status": "UNASSIGNED_PRESERVE_EXISTING",
+            "field_status": "APPROXIMATE_SELECTOR_VISUAL_REVIEW_PENDING",
+            "club_reuse_policy": "Same profile UID across national and club memberships; club binary unchanged."
           }
         },
         {
@@ -3520,7 +4591,7 @@
           "roster_source": "cm_afcon",
           "roster_status": "HISTORICAL_CALLUP_CANDIDATE",
           "shirt_number": 5,
-          "appearance_status": "RAW_PROFILE_RETAINED_NATIVE_VISUAL_REVIEW_PENDING",
+          "appearance_status": "INDIVIDUAL_NATIVE_CANDIDATE_RUNTIME_PENDING",
           "native_record_id": null,
           "weight_kg": 79,
           "preferred_foot": "L",
@@ -3561,6 +4632,46 @@
               "112",
               "16"
             ]
+          },
+          "game_appearance": {
+            "profile_id": "APPEARANCE:UID:20042341",
+            "fields": {
+              "hair": 14,
+              "hair_color": 1,
+              "facial_hair": 0,
+              "facial_color": 0,
+              "skin_shade": 3,
+              "body_type": 3
+            },
+            "editor_display_codes": {
+              "hair": "e2",
+              "hair_color": "b",
+              "facial_hair": "a",
+              "facial_color": "a",
+              "skin_shade": "d",
+              "body_type": "d"
+            },
+            "values": [
+              14,
+              1,
+              0,
+              0,
+              3,
+              3
+            ],
+            "source_type": "WE2002_EDITOR_PRESET_NAME_DOB_MATCH",
+            "source": "https://github.com/zetaprog/Easy-Mcr-Winning-Eleven-2002-PS1/blob/30af1fe59cf96beee3b066f6cdfcb1b6f3df37cc/fifatomcr/bin/Debug/net8.0-windows10.0.17763.0/mydatabase.db",
+            "source_date": "source commit 2026-05; individual appearance date unknown",
+            "source_identity": {
+              "we_id": 237469,
+              "name": "Nouhou",
+              "dob": "1997-06-23"
+            },
+            "description": "Imported source model selector codes, historical model not guaranteed exact on 2026-06-11.",
+            "runtime_verified": false,
+            "body_status": "MODEL_CANDIDATE",
+            "field_status": "SOURCE_PRESET_NATIVE_PAL_RUNTIME_PENDING",
+            "club_reuse_policy": "Same profile UID across national and club memberships; club binary unchanged."
           }
         },
         {
@@ -3666,7 +4777,7 @@
           "roster_source": "cm_dibango",
           "roster_status": "EDITORIAL_RECALL_NOT_LATEST_CALLUP",
           "shirt_number": 22,
-          "appearance_status": "RAW_PROFILE_RETAINED_NATIVE_VISUAL_REVIEW_PENDING",
+          "appearance_status": "INDIVIDUAL_NATIVE_CANDIDATE_RUNTIME_PENDING",
           "native_record_id": null,
           "weight_kg": 80,
           "preferred_foot": "L",
@@ -3707,6 +4818,45 @@
               "113",
               "18"
             ]
+          },
+          "game_appearance": {
+            "profile_id": "APPEARANCE:UID:2000090938",
+            "fields": {
+              "hair": 20,
+              "hair_color": 0,
+              "facial_hair": 0,
+              "facial_color": 0,
+              "skin_shade": 3,
+              "body_type": 2
+            },
+            "editor_display_codes": {
+              "hair": "i1",
+              "hair_color": "a",
+              "facial_hair": "a",
+              "facial_color": "a",
+              "skin_shade": "d",
+              "body_type": "c"
+            },
+            "values": [
+              20,
+              0,
+              0,
+              0,
+              3,
+              2
+            ],
+            "source_type": "NAMED_PHOTO_APPROXIMATION",
+            "source": "https://pbs.twimg.com/media/GR83ne4X0AARqTw.jpg",
+            "source_date": "2024-07",
+            "source_identity": {
+              "name": "Yvan Dibango",
+              "fm_uid": "2000090938"
+            },
+            "description": "Short dark closely cropped hair, no prominent facial hair; athletic silhouette.",
+            "runtime_verified": false,
+            "body_status": "MODEL_CANDIDATE",
+            "field_status": "APPROXIMATE_SELECTOR_VISUAL_REVIEW_PENDING",
+            "club_reuse_policy": "Same profile UID across national and club memberships; club binary unchanged."
           }
         },
         {
@@ -3789,7 +4939,7 @@
           "roster_source": "cm_march",
           "roster_status": "HISTORICAL_CALLUP_CANDIDATE",
           "shirt_number": 24,
-          "appearance_status": "RAW_PROFILE_RETAINED_NATIVE_VISUAL_REVIEW_PENDING",
+          "appearance_status": "INDIVIDUAL_NATIVE_CANDIDATE_RUNTIME_PENDING",
           "native_record_id": null,
           "weight_kg": 80,
           "preferred_foot": "R",
@@ -3830,6 +4980,45 @@
               "109",
               "17"
             ]
+          },
+          "game_appearance": {
+            "profile_id": "APPEARANCE:UID:2000014719",
+            "fields": {
+              "hair": 20,
+              "hair_color": 0,
+              "facial_hair": 2,
+              "facial_color": 0,
+              "skin_shade": 3,
+              "body_type": 3
+            },
+            "editor_display_codes": {
+              "hair": "i1",
+              "hair_color": "a",
+              "facial_hair": "c",
+              "facial_color": "a",
+              "skin_shade": "d",
+              "body_type": "d"
+            },
+            "values": [
+              20,
+              0,
+              2,
+              0,
+              3,
+              3
+            ],
+            "source_type": "NAMED_PHOTO_APPROXIMATION",
+            "source": "https://www.playmakerstats.com/img/jogadores/new/08/71/1310871_stephane_keller_20250715133036.jpg",
+            "source_date": "2025-07-15",
+            "source_identity": {
+              "name": "Stéphane Keller",
+              "fm_uid": "2000014719"
+            },
+            "description": "Short dark textured crop and chin beard, solid athletic upper body.",
+            "runtime_verified": false,
+            "body_status": "MODEL_CANDIDATE",
+            "field_status": "APPROXIMATE_SELECTOR_VISUAL_REVIEW_PENDING",
+            "club_reuse_policy": "Same profile UID across national and club memberships; club binary unchanged."
           }
         },
         {
@@ -3912,7 +5101,7 @@
           "roster_source": "cm_march2",
           "roster_status": "HISTORICAL_CALLUP_CANDIDATE",
           "shirt_number": 13,
-          "appearance_status": "RAW_PROFILE_RETAINED_NATIVE_VISUAL_REVIEW_PENDING",
+          "appearance_status": "INDIVIDUAL_NATIVE_CANDIDATE_RUNTIME_PENDING",
           "native_record_id": null,
           "weight_kg": 65,
           "preferred_foot": "L",
@@ -3953,6 +5142,45 @@
               "112",
               "17"
             ]
+          },
+          "game_appearance": {
+            "profile_id": "APPEARANCE:UID:49058321",
+            "fields": {
+              "hair": 19,
+              "hair_color": 0,
+              "facial_hair": 5,
+              "facial_color": 0,
+              "skin_shade": 3,
+              "body_type": null
+            },
+            "editor_display_codes": {
+              "hair": "h1",
+              "hair_color": "a",
+              "facial_hair": "f",
+              "facial_color": "a",
+              "skin_shade": "d",
+              "body_type": null
+            },
+            "values": [
+              19,
+              0,
+              5,
+              0,
+              3,
+              null
+            ],
+            "source_type": "NAMED_PHOTO_APPROXIMATION",
+            "source": "https://www.gettyimages.com/",
+            "source_date": "2022-09-08; Darlin Yongwa FC Lorient team presentation",
+            "source_identity": {
+              "name": "Darlin Yongwa",
+              "fm_uid": "49058321"
+            },
+            "description": "Short twists with shaved sides and beard; short textured template approximates twists, historical headshot.",
+            "runtime_verified": false,
+            "body_status": "UNASSIGNED_PRESERVE_EXISTING",
+            "field_status": "APPROXIMATE_SELECTOR_VISUAL_REVIEW_PENDING",
+            "club_reuse_policy": "Same profile UID across national and club memberships; club binary unchanged."
           }
         },
         {
@@ -4040,7 +5268,7 @@
           "roster_source": "cm_absent",
           "roster_status": "EDITORIAL_RECALL_NOT_LATEST_CALLUP",
           "shirt_number": 8,
-          "appearance_status": "RAW_PROFILE_RETAINED_NATIVE_VISUAL_REVIEW_PENDING",
+          "appearance_status": "INDIVIDUAL_NATIVE_CANDIDATE_RUNTIME_PENDING",
           "native_record_id": null,
           "weight_kg": 83,
           "preferred_foot": "R",
@@ -4081,6 +5309,46 @@
               "159",
               "17"
             ]
+          },
+          "game_appearance": {
+            "profile_id": "APPEARANCE:UID:48030711",
+            "fields": {
+              "hair": 30,
+              "hair_color": 0,
+              "facial_hair": 5,
+              "facial_color": 0,
+              "skin_shade": 3,
+              "body_type": 3
+            },
+            "editor_display_codes": {
+              "hair": "o1",
+              "hair_color": "a",
+              "facial_hair": "f",
+              "facial_color": "a",
+              "skin_shade": "d",
+              "body_type": "d"
+            },
+            "values": [
+              30,
+              0,
+              5,
+              0,
+              3,
+              3
+            ],
+            "source_type": "WE2002_EDITOR_PRESET_NAME_DOB_MATCH",
+            "source": "https://github.com/zetaprog/Easy-Mcr-Winning-Eleven-2002-PS1/blob/30af1fe59cf96beee3b066f6cdfcb1b6f3df37cc/fifatomcr/bin/Debug/net8.0-windows10.0.17763.0/mydatabase.db",
+            "source_date": "source commit 2026-05; individual appearance date unknown",
+            "source_identity": {
+              "we_id": 227236,
+              "name": "André-Franck Zambo Anguissa",
+              "dob": "1995-11-16"
+            },
+            "description": "Imported source model selector codes, historical model not guaranteed exact on 2026-06-11.",
+            "runtime_verified": false,
+            "body_status": "MODEL_CANDIDATE",
+            "field_status": "SOURCE_PRESET_NATIVE_PAL_RUNTIME_PENDING",
+            "club_reuse_policy": "Same profile UID across national and club memberships; club binary unchanged."
           }
         },
         {
@@ -4163,7 +5431,7 @@
           "roster_source": "cm_afcon",
           "roster_status": "HISTORICAL_CALLUP_CANDIDATE",
           "shirt_number": 6,
-          "appearance_status": "RAW_PROFILE_RETAINED_NATIVE_VISUAL_REVIEW_PENDING",
+          "appearance_status": "INDIVIDUAL_NATIVE_CANDIDATE_RUNTIME_PENDING",
           "native_record_id": null,
           "weight_kg": 77,
           "preferred_foot": "L",
@@ -4204,6 +5472,46 @@
               "146",
               "18"
             ]
+          },
+          "game_appearance": {
+            "profile_id": "APPEARANCE:UID:2000166563",
+            "fields": {
+              "hair": 19,
+              "hair_color": 0,
+              "facial_hair": 0,
+              "facial_color": 0,
+              "skin_shade": 3,
+              "body_type": 2
+            },
+            "editor_display_codes": {
+              "hair": "h1",
+              "hair_color": "a",
+              "facial_hair": "a",
+              "facial_color": "a",
+              "skin_shade": "d",
+              "body_type": "c"
+            },
+            "values": [
+              19,
+              0,
+              0,
+              0,
+              3,
+              2
+            ],
+            "source_type": "WE2002_EDITOR_PRESET_NAME_DOB_MATCH",
+            "source": "https://github.com/zetaprog/Easy-Mcr-Winning-Eleven-2002-PS1/blob/30af1fe59cf96beee3b066f6cdfcb1b6f3df37cc/fifatomcr/bin/Debug/net8.0-windows10.0.17763.0/mydatabase.db",
+            "source_date": "source commit 2026-05; individual appearance date unknown",
+            "source_identity": {
+              "we_id": 272500,
+              "name": "Carlos Baleba",
+              "dob": "2004-01-03"
+            },
+            "description": "Imported source model selector codes, historical model not guaranteed exact on 2026-06-11.",
+            "runtime_verified": false,
+            "body_status": "MODEL_CANDIDATE",
+            "field_status": "SOURCE_PRESET_NATIVE_PAL_RUNTIME_PENDING",
+            "club_reuse_policy": "Same profile UID across national and club memberships; club binary unchanged."
           }
         },
         {
@@ -4286,7 +5594,7 @@
           "roster_source": "cm_march",
           "roster_status": "HISTORICAL_CALLUP_CANDIDATE",
           "shirt_number": 15,
-          "appearance_status": "RAW_PROFILE_RETAINED_NATIVE_VISUAL_REVIEW_PENDING",
+          "appearance_status": "INDIVIDUAL_NATIVE_CANDIDATE_RUNTIME_PENDING",
           "native_record_id": null,
           "weight_kg": 79,
           "preferred_foot": "R",
@@ -4327,6 +5635,45 @@
               "125",
               "16"
             ]
+          },
+          "game_appearance": {
+            "profile_id": "APPEARANCE:UID:2000224667",
+            "fields": {
+              "hair": 19,
+              "hair_color": 0,
+              "facial_hair": 0,
+              "facial_color": 0,
+              "skin_shade": 3,
+              "body_type": 2
+            },
+            "editor_display_codes": {
+              "hair": "h1",
+              "hair_color": "a",
+              "facial_hair": "a",
+              "facial_color": "a",
+              "skin_shade": "d",
+              "body_type": "c"
+            },
+            "values": [
+              19,
+              0,
+              0,
+              0,
+              3,
+              2
+            ],
+            "source_type": "NAMED_PHOTO_APPROXIMATION",
+            "source": "https://www.gettyimages.com/",
+            "source_date": "2025-09-18; Arthur Avom Ebong, FC Lorient team presentation",
+            "source_identity": {
+              "name": "Arthur Avom",
+              "fm_uid": "2000224667"
+            },
+            "description": "Short tight curls, tapered sides, no prominent beard; athletic upper body.",
+            "runtime_verified": false,
+            "body_status": "MODEL_CANDIDATE",
+            "field_status": "APPROXIMATE_SELECTOR_VISUAL_REVIEW_PENDING",
+            "club_reuse_policy": "Same profile UID across national and club memberships; club binary unchanged."
           }
         },
         {
@@ -4409,7 +5756,7 @@
           "roster_source": "cm_afcon",
           "roster_status": "HISTORICAL_CALLUP_CANDIDATE",
           "shirt_number": 19,
-          "appearance_status": "RAW_PROFILE_RETAINED_NATIVE_VISUAL_REVIEW_PENDING",
+          "appearance_status": "INDIVIDUAL_NATIVE_CANDIDATE_RUNTIME_PENDING",
           "native_record_id": null,
           "weight_kg": 79,
           "preferred_foot": "L",
@@ -4450,6 +5797,45 @@
               "111",
               "17"
             ]
+          },
+          "game_appearance": {
+            "profile_id": "APPEARANCE:UID:2000165625",
+            "fields": {
+              "hair": 30,
+              "hair_color": 0,
+              "facial_hair": 6,
+              "facial_color": 0,
+              "skin_shade": 3,
+              "body_type": 3
+            },
+            "editor_display_codes": {
+              "hair": "o1",
+              "hair_color": "a",
+              "facial_hair": "g",
+              "facial_color": "a",
+              "skin_shade": "d",
+              "body_type": "d"
+            },
+            "values": [
+              30,
+              0,
+              6,
+              0,
+              3,
+              3
+            ],
+            "source_type": "NAMED_PHOTO_APPROXIMATION",
+            "source": "https://cdn-img.zerozero.pt/img/jogadores/new/94/46/949446_martin_ndzie_20251111220334.jpg",
+            "source_date": "2025-11-11",
+            "source_identity": {
+              "name": "Martin Ndzie",
+              "fm_uid": "2000165625"
+            },
+            "description": "Tied short locs with lighter ends and short chin beard; long loc preset approximate, no highlights.",
+            "runtime_verified": false,
+            "body_status": "MODEL_CANDIDATE",
+            "field_status": "APPROXIMATE_SELECTOR_VISUAL_REVIEW_PENDING",
+            "club_reuse_policy": "Same profile UID across national and club memberships; club binary unchanged."
           }
         },
         {
@@ -4532,7 +5918,7 @@
           "roster_source": "cm_afcon",
           "roster_status": "HISTORICAL_CALLUP_CANDIDATE",
           "shirt_number": 20,
-          "appearance_status": "RAW_PROFILE_RETAINED_NATIVE_VISUAL_REVIEW_PENDING",
+          "appearance_status": "INDIVIDUAL_NATIVE_CANDIDATE_RUNTIME_PENDING",
           "native_record_id": null,
           "weight_kg": 66,
           "preferred_foot": "R",
@@ -4573,6 +5959,45 @@
               "116",
               "16"
             ]
+          },
+          "game_appearance": {
+            "profile_id": "APPEARANCE:UID:2000097351",
+            "fields": {
+              "hair": 19,
+              "hair_color": 0,
+              "facial_hair": 2,
+              "facial_color": 0,
+              "skin_shade": 3,
+              "body_type": 2
+            },
+            "editor_display_codes": {
+              "hair": "h1",
+              "hair_color": "a",
+              "facial_hair": "c",
+              "facial_color": "a",
+              "skin_shade": "d",
+              "body_type": "c"
+            },
+            "values": [
+              19,
+              0,
+              2,
+              0,
+              3,
+              2
+            ],
+            "source_type": "NAMED_PHOTO_APPROXIMATION",
+            "source": "https://actucameroun.com/2025/08/03/brice-ambina-illumine-la-norvege-le-maestro-camerounais-en-feu-avec-valerenga/",
+            "source_date": "2025-08-03",
+            "source_identity": {
+              "name": "Brice Ambina",
+              "fm_uid": "2000097351"
+            },
+            "description": "Short tight curls with chin beard, athletic silhouette.",
+            "runtime_verified": false,
+            "body_status": "MODEL_CANDIDATE",
+            "field_status": "APPROXIMATE_SELECTOR_VISUAL_REVIEW_PENDING",
+            "club_reuse_policy": "Same profile UID across national and club memberships; club binary unchanged."
           }
         },
         {
@@ -4655,7 +6080,7 @@
           "roster_source": "cm_march",
           "roster_status": "HISTORICAL_CALLUP_CANDIDATE",
           "shirt_number": 14,
-          "appearance_status": "RAW_PROFILE_RETAINED_NATIVE_VISUAL_REVIEW_PENDING",
+          "appearance_status": "INDIVIDUAL_NATIVE_CANDIDATE_RUNTIME_PENDING",
           "native_record_id": null,
           "weight_kg": 68,
           "preferred_foot": "R",
@@ -4696,6 +6121,46 @@
               "121",
               "13"
             ]
+          },
+          "game_appearance": {
+            "profile_id": "APPEARANCE:UID:29165730",
+            "fields": {
+              "hair": 19,
+              "hair_color": 0,
+              "facial_hair": 4,
+              "facial_color": 0,
+              "skin_shade": 2,
+              "body_type": 2
+            },
+            "editor_display_codes": {
+              "hair": "h1",
+              "hair_color": "a",
+              "facial_hair": "e",
+              "facial_color": "a",
+              "skin_shade": "c",
+              "body_type": "c"
+            },
+            "values": [
+              19,
+              0,
+              4,
+              0,
+              2,
+              2
+            ],
+            "source_type": "WE2002_EDITOR_PRESET_NAME_DOB_MATCH",
+            "source": "https://github.com/zetaprog/Easy-Mcr-Winning-Eleven-2002-PS1/blob/30af1fe59cf96beee3b066f6cdfcb1b6f3df37cc/fifatomcr/bin/Debug/net8.0-windows10.0.17763.0/mydatabase.db",
+            "source_date": "source commit 2026-05; individual appearance date unknown",
+            "source_identity": {
+              "we_id": 239631,
+              "name": "D. Namaso",
+              "dob": "2000-08-28"
+            },
+            "description": "Imported source model selector codes, historical model not guaranteed exact on 2026-06-11.",
+            "runtime_verified": false,
+            "body_status": "MODEL_CANDIDATE",
+            "field_status": "SOURCE_PRESET_NATIVE_PAL_RUNTIME_PENDING",
+            "club_reuse_policy": "Same profile UID across national and club memberships; club binary unchanged."
           }
         },
         {
@@ -4778,7 +6243,7 @@
           "roster_source": "cm_march",
           "roster_status": "HISTORICAL_CALLUP_CANDIDATE",
           "shirt_number": 7,
-          "appearance_status": "RAW_PROFILE_RETAINED_NATIVE_VISUAL_REVIEW_PENDING",
+          "appearance_status": "INDIVIDUAL_NATIVE_CANDIDATE_RUNTIME_PENDING",
           "native_record_id": null,
           "weight_kg": 70,
           "preferred_foot": "R",
@@ -4819,6 +6284,45 @@
               "114",
               "16"
             ]
+          },
+          "game_appearance": {
+            "profile_id": "APPEARANCE:UID:84161642",
+            "fields": {
+              "hair": 30,
+              "hair_color": 1,
+              "facial_hair": 0,
+              "facial_color": 0,
+              "skin_shade": 3,
+              "body_type": null
+            },
+            "editor_display_codes": {
+              "hair": "o1",
+              "hair_color": "b",
+              "facial_hair": "a",
+              "facial_color": "a",
+              "skin_shade": "d",
+              "body_type": null
+            },
+            "values": [
+              30,
+              1,
+              0,
+              0,
+              3,
+              null
+            ],
+            "source_type": "NAMED_PHOTO_APPROXIMATION",
+            "source": "https://cdn-img.staticzz.com/img/planteis/new/09/54/11640954_ryan_fosso_20241129171751.jpg",
+            "source_date": "2024-11-29",
+            "source_identity": {
+              "name": "Ryan Fosso",
+              "fm_uid": "84161642"
+            },
+            "description": "Shoulder-length brown-black locs, no prominent beard; one hair palette, cropped photo.",
+            "runtime_verified": false,
+            "body_status": "UNASSIGNED_PRESERVE_EXISTING",
+            "field_status": "APPROXIMATE_SELECTOR_VISUAL_REVIEW_PENDING",
+            "club_reuse_policy": "Same profile UID across national and club memberships; club binary unchanged."
           }
         },
         {
@@ -4924,7 +6428,7 @@
           "roster_source": "cm_march",
           "roster_status": "HISTORICAL_CALLUP_CANDIDATE",
           "shirt_number": 10,
-          "appearance_status": "RAW_PROFILE_RETAINED_NATIVE_VISUAL_REVIEW_PENDING",
+          "appearance_status": "INDIVIDUAL_NATIVE_CANDIDATE_RUNTIME_PENDING",
           "native_record_id": null,
           "weight_kg": 65,
           "preferred_foot": "L",
@@ -4965,6 +6469,46 @@
               "149",
               "13"
             ]
+          },
+          "game_appearance": {
+            "profile_id": "APPEARANCE:UID:48042658",
+            "fields": {
+              "hair": 24,
+              "hair_color": 0,
+              "facial_hair": 5,
+              "facial_color": 0,
+              "skin_shade": 2,
+              "body_type": 4
+            },
+            "editor_display_codes": {
+              "hair": "k1",
+              "hair_color": "a",
+              "facial_hair": "f",
+              "facial_color": "a",
+              "skin_shade": "c",
+              "body_type": "e"
+            },
+            "values": [
+              24,
+              0,
+              5,
+              0,
+              2,
+              4
+            ],
+            "source_type": "WE2002_EDITOR_PRESET_NAME_DOB_MATCH",
+            "source": "https://github.com/zetaprog/Easy-Mcr-Winning-Eleven-2002-PS1/blob/30af1fe59cf96beee3b066f6cdfcb1b6f3df37cc/fifatomcr/bin/Debug/net8.0-windows10.0.17763.0/mydatabase.db",
+            "source_date": "source commit 2026-05; individual appearance date unknown",
+            "source_identity": {
+              "we_id": 243014,
+              "name": "Bryan Mbeumo",
+              "dob": "1999-08-07"
+            },
+            "description": "Imported source model selector codes, historical model not guaranteed exact on 2026-06-11.",
+            "runtime_verified": false,
+            "body_status": "MODEL_CANDIDATE",
+            "field_status": "SOURCE_PRESET_NATIVE_PAL_RUNTIME_PENDING",
+            "club_reuse_policy": "Same profile UID across national and club memberships; club binary unchanged."
           }
         },
         {
@@ -5070,7 +6614,7 @@
           "roster_source": "cm_march2",
           "roster_status": "HISTORICAL_CALLUP_CANDIDATE",
           "shirt_number": 26,
-          "appearance_status": "RAW_PROFILE_RETAINED_NATIVE_VISUAL_REVIEW_PENDING",
+          "appearance_status": "INDIVIDUAL_NATIVE_CANDIDATE_RUNTIME_PENDING",
           "native_record_id": null,
           "weight_kg": 78,
           "preferred_foot": "R",
@@ -5111,6 +6655,46 @@
               "117",
               "16"
             ]
+          },
+          "game_appearance": {
+            "profile_id": "APPEARANCE:UID:2000426277",
+            "fields": {
+              "hair": 20,
+              "hair_color": 0,
+              "facial_hair": 0,
+              "facial_color": 1,
+              "skin_shade": 3,
+              "body_type": 0
+            },
+            "editor_display_codes": {
+              "hair": "i1",
+              "hair_color": "a",
+              "facial_hair": "a",
+              "facial_color": "b",
+              "skin_shade": "d",
+              "body_type": "a"
+            },
+            "values": [
+              20,
+              0,
+              0,
+              1,
+              3,
+              0
+            ],
+            "source_type": "WE2002_EDITOR_PRESET_NAME_DOB_MATCH",
+            "source": "https://github.com/zetaprog/Easy-Mcr-Winning-Eleven-2002-PS1/blob/30af1fe59cf96beee3b066f6cdfcb1b6f3df37cc/fifatomcr/bin/Debug/net8.0-windows10.0.17763.0/mydatabase.db",
+            "source_date": "source commit 2026-05; individual appearance date unknown",
+            "source_identity": {
+              "we_id": 76416,
+              "name": "Christian Kofane",
+              "dob": "2006-07-26"
+            },
+            "description": "Imported source model selector codes, historical model not guaranteed exact on 2026-06-11.",
+            "runtime_verified": false,
+            "body_status": "MODEL_CANDIDATE",
+            "field_status": "SOURCE_PRESET_NATIVE_PAL_RUNTIME_PENDING",
+            "club_reuse_policy": "Same profile UID across national and club memberships; club binary unchanged."
           }
         },
         {
@@ -5193,7 +6777,7 @@
           "roster_source": "cm_march2",
           "roster_status": "HISTORICAL_CALLUP_CANDIDATE",
           "shirt_number": 21,
-          "appearance_status": "RAW_PROFILE_RETAINED_NATIVE_VISUAL_REVIEW_PENDING",
+          "appearance_status": "INDIVIDUAL_NATIVE_CANDIDATE_RUNTIME_PENDING",
           "native_record_id": null,
           "weight_kg": 75,
           "preferred_foot": "R",
@@ -5234,6 +6818,46 @@
               "132",
               "16"
             ]
+          },
+          "game_appearance": {
+            "profile_id": "APPEARANCE:UID:2000190386",
+            "fields": {
+              "hair": 20,
+              "hair_color": 0,
+              "facial_hair": 0,
+              "facial_color": 0,
+              "skin_shade": 3,
+              "body_type": 2
+            },
+            "editor_display_codes": {
+              "hair": "i1",
+              "hair_color": "a",
+              "facial_hair": "a",
+              "facial_color": "a",
+              "skin_shade": "d",
+              "body_type": "c"
+            },
+            "values": [
+              20,
+              0,
+              0,
+              0,
+              3,
+              2
+            ],
+            "source_type": "WE2002_EDITOR_PRESET_NAME_DOB_MATCH",
+            "source": "https://github.com/zetaprog/Easy-Mcr-Winning-Eleven-2002-PS1/blob/30af1fe59cf96beee3b066f6cdfcb1b6f3df37cc/fifatomcr/bin/Debug/net8.0-windows10.0.17763.0/mydatabase.db",
+            "source_date": "source commit 2026-05; individual appearance date unknown",
+            "source_identity": {
+              "we_id": 271414,
+              "name": "Karl Edouard Etta Eyong",
+              "dob": "2003-10-14"
+            },
+            "description": "Imported source model selector codes, historical model not guaranteed exact on 2026-06-11.",
+            "runtime_verified": false,
+            "body_status": "MODEL_CANDIDATE",
+            "field_status": "SOURCE_PRESET_NATIVE_PAL_RUNTIME_PENDING",
+            "club_reuse_policy": "Same profile UID across national and club memberships; club binary unchanged."
           }
         },
         {
@@ -5316,7 +6940,7 @@
           "roster_source": "cm_afcon",
           "roster_status": "HISTORICAL_CALLUP_CANDIDATE",
           "shirt_number": 9,
-          "appearance_status": "RAW_PROFILE_RETAINED_NATIVE_VISUAL_REVIEW_PENDING",
+          "appearance_status": "INDIVIDUAL_NATIVE_CANDIDATE_RUNTIME_PENDING",
           "native_record_id": null,
           "weight_kg": 75,
           "preferred_foot": "R",
@@ -5357,6 +6981,46 @@
               "124",
               "12"
             ]
+          },
+          "game_appearance": {
+            "profile_id": "APPEARANCE:UID:48043837",
+            "fields": {
+              "hair": 22,
+              "hair_color": 0,
+              "facial_hair": 5,
+              "facial_color": 0,
+              "skin_shade": 3,
+              "body_type": 2
+            },
+            "editor_display_codes": {
+              "hair": "i3",
+              "hair_color": "a",
+              "facial_hair": "f",
+              "facial_color": "a",
+              "skin_shade": "d",
+              "body_type": "c"
+            },
+            "values": [
+              22,
+              0,
+              5,
+              0,
+              3,
+              2
+            ],
+            "source_type": "WE2002_EDITOR_PRESET_NAME_DOB_MATCH",
+            "source": "https://github.com/zetaprog/Easy-Mcr-Winning-Eleven-2002-PS1/blob/30af1fe59cf96beee3b066f6cdfcb1b6f3df37cc/fifatomcr/bin/Debug/net8.0-windows10.0.17763.0/mydatabase.db",
+            "source_date": "source commit 2026-05; individual appearance date unknown",
+            "source_identity": {
+              "we_id": 266299,
+              "name": "F. Magri",
+              "dob": "1999-09-04"
+            },
+            "description": "Imported source model selector codes, historical model not guaranteed exact on 2026-06-11.",
+            "runtime_verified": false,
+            "body_status": "MODEL_CANDIDATE",
+            "field_status": "SOURCE_PRESET_NATIVE_PAL_RUNTIME_PENDING",
+            "club_reuse_policy": "Same profile UID across national and club memberships; club binary unchanged."
           }
         },
         {
@@ -5439,7 +7103,7 @@
           "roster_source": "cm_afcon",
           "roster_status": "HISTORICAL_CALLUP_CANDIDATE",
           "shirt_number": 11,
-          "appearance_status": "RAW_PROFILE_RETAINED_NATIVE_VISUAL_REVIEW_PENDING",
+          "appearance_status": "INDIVIDUAL_NATIVE_CANDIDATE_RUNTIME_PENDING",
           "native_record_id": null,
           "weight_kg": 72,
           "preferred_foot": "R",
@@ -5480,6 +7144,46 @@
               "112",
               "16"
             ]
+          },
+          "game_appearance": {
+            "profile_id": "APPEARANCE:UID:20040254",
+            "fields": {
+              "hair": 24,
+              "hair_color": 0,
+              "facial_hair": 6,
+              "facial_color": 6,
+              "skin_shade": 3,
+              "body_type": 3
+            },
+            "editor_display_codes": {
+              "hair": "k1",
+              "hair_color": "a",
+              "facial_hair": "g",
+              "facial_color": "g",
+              "skin_shade": "d",
+              "body_type": "d"
+            },
+            "values": [
+              24,
+              0,
+              6,
+              6,
+              3,
+              3
+            ],
+            "source_type": "WE2002_EDITOR_PRESET_NAME_DOB_MATCH",
+            "source": "https://github.com/zetaprog/Easy-Mcr-Winning-Eleven-2002-PS1/blob/30af1fe59cf96beee3b066f6cdfcb1b6f3df37cc/fifatomcr/bin/Debug/net8.0-windows10.0.17763.0/mydatabase.db",
+            "source_date": "source commit 2026-05; individual appearance date unknown",
+            "source_identity": {
+              "we_id": 231138,
+              "name": "Christian Bassogog",
+              "dob": "1995-10-18"
+            },
+            "description": "Imported source model selector codes, historical model not guaranteed exact on 2026-06-11.",
+            "runtime_verified": false,
+            "body_status": "MODEL_CANDIDATE",
+            "field_status": "SOURCE_PRESET_NATIVE_PAL_RUNTIME_PENDING",
+            "club_reuse_policy": "Same profile UID across national and club memberships; club binary unchanged."
           }
         },
         {
@@ -5562,7 +7266,7 @@
           "roster_source": "cm_march",
           "roster_status": "HISTORICAL_CALLUP_CANDIDATE",
           "shirt_number": 18,
-          "appearance_status": "RAW_PROFILE_RETAINED_NATIVE_VISUAL_REVIEW_PENDING",
+          "appearance_status": "INDIVIDUAL_NATIVE_CANDIDATE_RUNTIME_PENDING",
           "native_record_id": null,
           "weight_kg": 68,
           "preferred_foot": "R",
@@ -5603,6 +7307,45 @@
               "86",
               "15"
             ]
+          },
+          "game_appearance": {
+            "profile_id": "APPEARANCE:UID:2000435516",
+            "fields": {
+              "hair": 20,
+              "hair_color": 0,
+              "facial_hair": 0,
+              "facial_color": 0,
+              "skin_shade": 2,
+              "body_type": 1
+            },
+            "editor_display_codes": {
+              "hair": "i1",
+              "hair_color": "a",
+              "facial_hair": "a",
+              "facial_color": "a",
+              "skin_shade": "c",
+              "body_type": "b"
+            },
+            "values": [
+              20,
+              0,
+              0,
+              0,
+              2,
+              1
+            ],
+            "source_type": "NAMED_PHOTO_APPROXIMATION",
+            "source": "https://africafoot.com/wp-content/uploads/2024/10/Angel-Yondjo.jpg",
+            "source_date": "2024-10",
+            "source_identity": {
+              "name": "Angel Matah Yondjo",
+              "fm_uid": "2000435516"
+            },
+            "description": "Short dark cropped hair, clean shaven, slender upper body; young-player historical portrait.",
+            "runtime_verified": false,
+            "body_status": "MODEL_CANDIDATE",
+            "field_status": "APPROXIMATE_SELECTOR_VISUAL_REVIEW_PENDING",
+            "club_reuse_policy": "Same profile UID across national and club memberships; club binary unchanged."
           }
         }
       ]
@@ -5623,7 +7366,14 @@
     "editorial_numbers": 7,
     "unique_numbers_per_team": true,
     "appearance_native_verified": 0,
-    "game_modified": false
+    "game_modified": false,
+    "appearance_individual_profiles": 44,
+    "appearance_source_presets": 27,
+    "appearance_photo_candidates": 17,
+    "appearance_complete_six_fields": 37,
+    "appearance_body_pending": 7,
+    "appearance_shared_club_candidates": 8,
+    "appearance_fields_assigned": 257
   },
   "profile_sources": {
     "sr24": "https://footballsquads.co.uk/national/eurocham/euro2024/serbia.htm",
@@ -5643,5 +7393,54 @@
     "fos": "https://www.lequipe.fr/fiche/ryan-fosso/151843",
     "fm": "https://github.com/vfxper/fm26/blob/main/2600%E7%90%83%E5%91%98%E5%B1%9E%E6%80%A7.csv",
     "converter": "https://github.com/Nevmerlyk/ISS26-Updates/blob/feature/v096-player-database-integration/tools/iss26_fm26_import.py"
+  },
+  "appearance_schema": {
+    "fields": [
+      "hair",
+      "hair_color",
+      "facial_hair",
+      "facial_color",
+      "skin_shade",
+      "body_type"
+    ],
+    "bit_ranges": [
+      [
+        4,
+        5
+      ],
+      [
+        9,
+        4
+      ],
+      [
+        13,
+        4
+      ],
+      [
+        17,
+        3
+      ],
+      [
+        32,
+        2
+      ],
+      [
+        34,
+        3
+      ]
+    ],
+    "selector_limits": [
+      32,
+      8,
+      7,
+      7,
+      4,
+      8
+    ],
+    "native_reference": "https://github.com/zetaprog/Easy-Mcr-Winning-Eleven-2002-PS1/blob/30af1fe59cf96beee3b066f6cdfcb1b6f3df37cc/fifatomcr/bin/Debug/net8.0-windows10.0.17763.0/mydatabase.db",
+    "native_reference_blob_sha": "13f6e888ed44af5dd760944c3430b00ad8a18aa7",
+    "mapping_source": "tools/match_v096_we2002_appearance.py",
+    "appearance_date_policy": "Prefer references at or before 2026-06-11; date-unpinned historical editor models retained as provisional.",
+    "policy": "No ethnicity-to-skin conversion. Photo-based skin and body are coarse visual approximations. Null preserves native field until verified; no unproven facial geometry, tattoos or accessories."
   }
 }
