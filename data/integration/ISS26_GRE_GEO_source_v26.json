@@ -121,7 +121,42 @@
             "source": "https://github.com/vfxper/fm26/blob/main/2600%E7%90%83%E5%91%98%E5%B1%9E%E6%80%A7.csv"
           },
           "native_record_id": null,
-          "appearance_status": "PENDING_SOURCE_PRESET_MATCH"
+          "appearance_status": "SOURCE_PRESET_NATIVE_PAL_RUNTIME_PENDING",
+          "game_appearance": {
+            "profile_id": "APPEARANCE:UID:92017506",
+            "fields": {
+              "hair": 22,
+              "hair_color": 1,
+              "facial_hair": 0,
+              "facial_color": 0,
+              "skin_shade": 0,
+              "body_type": 2
+            },
+            "values": [
+              22,
+              1,
+              0,
+              0,
+              0,
+              2
+            ],
+            "editor_display_codes": [
+              "i3",
+              "b",
+              "a",
+              "a",
+              "a",
+              "c"
+            ],
+            "source_type": "WE2002_EDITOR_PRESET_NAME_DOB",
+            "source": "https://github.com/zetaprog/Easy-Mcr-Winning-Eleven-2002-PS1/blob/30af1fe59cf96beee3b066f6cdfcb1b6f3df37cc/fifatomcr/bin/Debug/net8.0-windows10.0.17763.0/mydatabase.db",
+            "source_identity": {
+              "we_id": 211990,
+              "name": "Odysseas Vlachodimos",
+              "dob": "1994-04-26"
+            },
+            "runtime_verified": false
+          }
         },
         {
           "candidate_slot": 2,
@@ -229,7 +264,42 @@
             "source": "https://github.com/vfxper/fm26/blob/main/2600%E7%90%83%E5%91%98%E5%B1%9E%E6%80%A7.csv"
           },
           "native_record_id": null,
-          "appearance_status": "PENDING_SOURCE_PRESET_MATCH"
+          "appearance_status": "SOURCE_PRESET_NATIVE_PAL_RUNTIME_PENDING",
+          "game_appearance": {
+            "profile_id": "APPEARANCE:UID:36149384",
+            "fields": {
+              "hair": 27,
+              "hair_color": 1,
+              "facial_hair": 0,
+              "facial_color": 2,
+              "skin_shade": 0,
+              "body_type": 2
+            },
+            "values": [
+              27,
+              1,
+              0,
+              2,
+              0,
+              2
+            ],
+            "editor_display_codes": [
+              "l3",
+              "b",
+              "a",
+              "c",
+              "a",
+              "c"
+            ],
+            "source_type": "WE2002_EDITOR_PRESET_INITIAL_SURNAME_DOB_NATION",
+            "source": "https://github.com/zetaprog/Easy-Mcr-Winning-Eleven-2002-PS1/blob/30af1fe59cf96beee3b066f6cdfcb1b6f3df37cc/fifatomcr/bin/Debug/net8.0-windows10.0.17763.0/mydatabase.db",
+            "source_identity": {
+              "we_id": 252552,
+              "name": "K. Tzolakis",
+              "dob": "2002-11-08"
+            },
+            "runtime_verified": false
+          }
         },
         {
           "candidate_slot": 3,
@@ -344,7 +414,42 @@
             "source": "https://github.com/vfxper/fm26/blob/main/2600%E7%90%83%E5%91%98%E5%B1%9E%E6%80%A7.csv"
           },
           "native_record_id": null,
-          "appearance_status": "PENDING_SOURCE_PRESET_MATCH"
+          "appearance_status": "SOURCE_PRESET_NATIVE_PAL_RUNTIME_PENDING",
+          "game_appearance": {
+            "profile_id": "APPEARANCE:UID:36141838",
+            "fields": {
+              "hair": 26,
+              "hair_color": 6,
+              "facial_hair": 0,
+              "facial_color": 0,
+              "skin_shade": 0,
+              "body_type": 0
+            },
+            "values": [
+              26,
+              6,
+              0,
+              0,
+              0,
+              0
+            ],
+            "editor_display_codes": [
+              "l2",
+              "g",
+              "a",
+              "a",
+              "a",
+              "a"
+            ],
+            "source_type": "WE2002_EDITOR_PRESET_INITIAL_SURNAME_DOB_NATION",
+            "source": "https://github.com/zetaprog/Easy-Mcr-Winning-Eleven-2002-PS1/blob/30af1fe59cf96beee3b066f6cdfcb1b6f3df37cc/fifatomcr/bin/Debug/net8.0-windows10.0.17763.0/mydatabase.db",
+            "source_identity": {
+              "we_id": 255634,
+              "name": "G. Vagiannidis",
+              "dob": "2001-09-12"
+            },
+            "runtime_verified": false
+          }
         },
         {
           "candidate_slot": 4,
@@ -452,7 +557,42 @@
             "source": "https://github.com/vfxper/fm26/blob/main/2600%E7%90%83%E5%91%98%E5%B1%9E%E6%80%A7.csv"
           },
           "native_record_id": null,
-          "appearance_status": "PENDING_SOURCE_PRESET_MATCH"
+          "appearance_status": "SOURCE_PRESET_NATIVE_PAL_RUNTIME_PENDING",
+          "game_appearance": {
+            "profile_id": "APPEARANCE:UID:36159445",
+            "fields": {
+              "hair": 27,
+              "hair_color": 0,
+              "facial_hair": 6,
+              "facial_color": 2,
+              "skin_shade": 0,
+              "body_type": 2
+            },
+            "values": [
+              27,
+              0,
+              6,
+              2,
+              0,
+              2
+            ],
+            "editor_display_codes": [
+              "l3",
+              "a",
+              "g",
+              "c",
+              "a",
+              "c"
+            ],
+            "source_type": "WE2002_EDITOR_PRESET_INITIAL_SURNAME_DOB_NATION",
+            "source": "https://github.com/zetaprog/Easy-Mcr-Winning-Eleven-2002-PS1/blob/30af1fe59cf96beee3b066f6cdfcb1b6f3df37cc/fifatomcr/bin/Debug/net8.0-windows10.0.17763.0/mydatabase.db",
+            "source_identity": {
+              "we_id": 270077,
+              "name": "K. Koulierakis",
+              "dob": "2003-11-28"
+            },
+            "runtime_verified": false
+          }
         },
         {
           "candidate_slot": 5,
@@ -560,7 +700,42 @@
             "source": "https://github.com/vfxper/fm26/blob/main/2600%E7%90%83%E5%91%98%E5%B1%9E%E6%80%A7.csv"
           },
           "native_record_id": null,
-          "appearance_status": "PENDING_SOURCE_PRESET_MATCH"
+          "appearance_status": "SOURCE_PRESET_NATIVE_PAL_RUNTIME_PENDING",
+          "game_appearance": {
+            "profile_id": "APPEARANCE:UID:36116501",
+            "fields": {
+              "hair": 0,
+              "hair_color": 1,
+              "facial_hair": 5,
+              "facial_color": 2,
+              "skin_shade": 1,
+              "body_type": 3
+            },
+            "values": [
+              0,
+              1,
+              5,
+              2,
+              1,
+              3
+            ],
+            "editor_display_codes": [
+              "a1",
+              "b",
+              "f",
+              "c",
+              "b",
+              "d"
+            ],
+            "source_type": "WE2002_EDITOR_PRESET_NAME_DOB",
+            "source": "https://github.com/zetaprog/Easy-Mcr-Winning-Eleven-2002-PS1/blob/30af1fe59cf96beee3b066f6cdfcb1b6f3df37cc/fifatomcr/bin/Debug/net8.0-windows10.0.17763.0/mydatabase.db",
+            "source_identity": {
+              "we_id": 242000,
+              "name": "Konstantinos Mavropanos",
+              "dob": "1997-12-11"
+            },
+            "runtime_verified": false
+          }
         },
         {
           "candidate_slot": 6,
@@ -668,7 +843,42 @@
             "source": "https://github.com/vfxper/fm26/blob/main/2600%E7%90%83%E5%91%98%E5%B1%9E%E6%80%A7.csv"
           },
           "native_record_id": null,
-          "appearance_status": "PENDING_SOURCE_PRESET_MATCH"
+          "appearance_status": "SOURCE_PRESET_NATIVE_PAL_RUNTIME_PENDING",
+          "game_appearance": {
+            "profile_id": "APPEARANCE:UID:36105386",
+            "fields": {
+              "hair": 20,
+              "hair_color": 1,
+              "facial_hair": 5,
+              "facial_color": 0,
+              "skin_shade": 0,
+              "body_type": 2
+            },
+            "values": [
+              20,
+              1,
+              5,
+              0,
+              0,
+              2
+            ],
+            "editor_display_codes": [
+              "i1",
+              "b",
+              "f",
+              "a",
+              "a",
+              "c"
+            ],
+            "source_type": "WE2002_EDITOR_PRESET_INITIAL_SURNAME_DOB_NATION",
+            "source": "https://github.com/zetaprog/Easy-Mcr-Winning-Eleven-2002-PS1/blob/30af1fe59cf96beee3b066f6cdfcb1b6f3df37cc/fifatomcr/bin/Debug/net8.0-windows10.0.17763.0/mydatabase.db",
+            "source_identity": {
+              "we_id": 234986,
+              "name": "P. Retsos",
+              "dob": "1998-08-09"
+            },
+            "runtime_verified": false
+          }
         },
         {
           "candidate_slot": 7,
@@ -776,7 +986,42 @@
             "source": "https://github.com/vfxper/fm26/blob/main/2600%E7%90%83%E5%91%98%E5%B1%9E%E6%80%A7.csv"
           },
           "native_record_id": null,
-          "appearance_status": "PENDING_SOURCE_PRESET_MATCH"
+          "appearance_status": "SOURCE_PRESET_NATIVE_PAL_RUNTIME_PENDING",
+          "game_appearance": {
+            "profile_id": "APPEARANCE:UID:36126363",
+            "fields": {
+              "hair": 26,
+              "hair_color": 0,
+              "facial_hair": 0,
+              "facial_color": 0,
+              "skin_shade": 0,
+              "body_type": 2
+            },
+            "values": [
+              26,
+              0,
+              0,
+              0,
+              0,
+              2
+            ],
+            "editor_display_codes": [
+              "l2",
+              "a",
+              "a",
+              "a",
+              "a",
+              "c"
+            ],
+            "source_type": "WE2002_EDITOR_PRESET_INITIAL_SURNAME_DOB_NATION",
+            "source": "https://github.com/zetaprog/Easy-Mcr-Winning-Eleven-2002-PS1/blob/30af1fe59cf96beee3b066f6cdfcb1b6f3df37cc/fifatomcr/bin/Debug/net8.0-windows10.0.17763.0/mydatabase.db",
+            "source_identity": {
+              "we_id": 255541,
+              "name": "L. Rota",
+              "dob": "1997-08-23"
+            },
+            "runtime_verified": false
+          }
         },
         {
           "candidate_slot": 8,
@@ -884,7 +1129,42 @@
             "source": "https://github.com/vfxper/fm26/blob/main/2600%E7%90%83%E5%91%98%E5%B1%9E%E6%80%A7.csv"
           },
           "native_record_id": null,
-          "appearance_status": "PENDING_SOURCE_PRESET_MATCH"
+          "appearance_status": "SOURCE_PRESET_NATIVE_PAL_RUNTIME_PENDING",
+          "game_appearance": {
+            "profile_id": "APPEARANCE:UID:37053040",
+            "fields": {
+              "hair": 20,
+              "hair_color": 1,
+              "facial_hair": 5,
+              "facial_color": 0,
+              "skin_shade": 0,
+              "body_type": 2
+            },
+            "values": [
+              20,
+              1,
+              5,
+              0,
+              0,
+              2
+            ],
+            "editor_display_codes": [
+              "i1",
+              "b",
+              "f",
+              "a",
+              "a",
+              "c"
+            ],
+            "source_type": "WE2002_EDITOR_PRESET_NAME_DOB",
+            "source": "https://github.com/zetaprog/Easy-Mcr-Winning-Eleven-2002-PS1/blob/30af1fe59cf96beee3b066f6cdfcb1b6f3df37cc/fifatomcr/bin/Debug/net8.0-windows10.0.17763.0/mydatabase.db",
+            "source_identity": {
+              "we_id": 229150,
+              "name": "Pantelis Hatzidiakos",
+              "dob": "1997-01-18"
+            },
+            "runtime_verified": false
+          }
         },
         {
           "candidate_slot": 9,
@@ -999,7 +1279,42 @@
             "source": "https://github.com/vfxper/fm26/blob/main/2600%E7%90%83%E5%91%98%E5%B1%9E%E6%80%A7.csv"
           },
           "native_record_id": null,
-          "appearance_status": "PENDING_SOURCE_PRESET_MATCH"
+          "appearance_status": "SOURCE_PRESET_NATIVE_PAL_RUNTIME_PENDING",
+          "game_appearance": {
+            "profile_id": "APPEARANCE:UID:36096824",
+            "fields": {
+              "hair": 30,
+              "hair_color": 1,
+              "facial_hair": 4,
+              "facial_color": 0,
+              "skin_shade": 0,
+              "body_type": 2
+            },
+            "values": [
+              30,
+              1,
+              4,
+              0,
+              0,
+              2
+            ],
+            "editor_display_codes": [
+              "o1",
+              "b",
+              "e",
+              "a",
+              "a",
+              "c"
+            ],
+            "source_type": "WE2002_EDITOR_PRESET_NAME_DOB",
+            "source": "https://github.com/zetaprog/Easy-Mcr-Winning-Eleven-2002-PS1/blob/30af1fe59cf96beee3b066f6cdfcb1b6f3df37cc/fifatomcr/bin/Debug/net8.0-windows10.0.17763.0/mydatabase.db",
+            "source_identity": {
+              "we_id": 232223,
+              "name": "Kostas Tsimikas",
+              "dob": "1996-05-12"
+            },
+            "runtime_verified": false
+          }
         },
         {
           "candidate_slot": 10,
@@ -1107,7 +1422,42 @@
             "source": "https://github.com/vfxper/fm26/blob/main/2600%E7%90%83%E5%91%98%E5%B1%9E%E6%80%A7.csv"
           },
           "native_record_id": null,
-          "appearance_status": "PENDING_SOURCE_PRESET_MATCH"
+          "appearance_status": "SOURCE_PRESET_NATIVE_PAL_RUNTIME_PENDING",
+          "game_appearance": {
+            "profile_id": "APPEARANCE:UID:36078574",
+            "fields": {
+              "hair": 22,
+              "hair_color": 0,
+              "facial_hair": 2,
+              "facial_color": 0,
+              "skin_shade": 1,
+              "body_type": 3
+            },
+            "values": [
+              22,
+              0,
+              2,
+              0,
+              1,
+              3
+            ],
+            "editor_display_codes": [
+              "i3",
+              "a",
+              "c",
+              "a",
+              "b",
+              "d"
+            ],
+            "source_type": "WE2002_EDITOR_PRESET_INITIAL_SURNAME_DOB_NATION",
+            "source": "https://github.com/zetaprog/Easy-Mcr-Winning-Eleven-2002-PS1/blob/30af1fe59cf96beee3b066f6cdfcb1b6f3df37cc/fifatomcr/bin/Debug/net8.0-windows10.0.17763.0/mydatabase.db",
+            "source_identity": {
+              "we_id": 236457,
+              "name": "D. Giannoulis",
+              "dob": "1995-10-17"
+            },
+            "runtime_verified": false
+          }
         },
         {
           "candidate_slot": 11,
@@ -1215,7 +1565,42 @@
             "source": "https://github.com/vfxper/fm26/blob/main/2600%E7%90%83%E5%91%98%E5%B1%9E%E6%80%A7.csv"
           },
           "native_record_id": null,
-          "appearance_status": "PENDING_SOURCE_PRESET_MATCH"
+          "appearance_status": "SOURCE_PRESET_NATIVE_PAL_RUNTIME_PENDING",
+          "game_appearance": {
+            "profile_id": "APPEARANCE:UID:36039037",
+            "fields": {
+              "hair": 14,
+              "hair_color": 0,
+              "facial_hair": 5,
+              "facial_color": 0,
+              "skin_shade": 0,
+              "body_type": 1
+            },
+            "values": [
+              14,
+              0,
+              5,
+              0,
+              0,
+              1
+            ],
+            "editor_display_codes": [
+              "e2",
+              "a",
+              "f",
+              "a",
+              "a",
+              "b"
+            ],
+            "source_type": "WE2002_EDITOR_PRESET_INITIAL_SURNAME_DOB_NATION",
+            "source": "https://github.com/zetaprog/Easy-Mcr-Winning-Eleven-2002-PS1/blob/30af1fe59cf96beee3b066f6cdfcb1b6f3df37cc/fifatomcr/bin/Debug/net8.0-windows10.0.17763.0/mydatabase.db",
+            "source_identity": {
+              "we_id": 208260,
+              "name": "Dimitrios Kourbelis",
+              "dob": "1993-11-02"
+            },
+            "runtime_verified": false
+          }
         },
         {
           "candidate_slot": 12,
@@ -1323,7 +1708,42 @@
             "source": "https://github.com/vfxper/fm26/blob/main/2600%E7%90%83%E5%91%98%E5%B1%9E%E6%80%A7.csv"
           },
           "native_record_id": null,
-          "appearance_status": "PENDING_SOURCE_PRESET_MATCH"
+          "appearance_status": "SOURCE_PRESET_NATIVE_PAL_RUNTIME_PENDING",
+          "game_appearance": {
+            "profile_id": "APPEARANCE:UID:2000273835",
+            "fields": {
+              "hair": 14,
+              "hair_color": 0,
+              "facial_hair": 0,
+              "facial_color": 1,
+              "skin_shade": 0,
+              "body_type": 2
+            },
+            "values": [
+              14,
+              0,
+              0,
+              1,
+              0,
+              2
+            ],
+            "editor_display_codes": [
+              "e2",
+              "a",
+              "a",
+              "b",
+              "a",
+              "c"
+            ],
+            "source_type": "WE2002_EDITOR_PRESET_INITIAL_SURNAME_DOB_NATION",
+            "source": "https://github.com/zetaprog/Easy-Mcr-Winning-Eleven-2002-PS1/blob/30af1fe59cf96beee3b066f6cdfcb1b6f3df37cc/fifatomcr/bin/Debug/net8.0-windows10.0.17763.0/mydatabase.db",
+            "source_identity": {
+              "we_id": 73884,
+              "name": "C. Mouzakitis",
+              "dob": "2006-12-25"
+            },
+            "runtime_verified": false
+          }
         },
         {
           "candidate_slot": 13,
@@ -1431,7 +1851,42 @@
             "source": "https://github.com/vfxper/fm26/blob/main/2600%E7%90%83%E5%91%98%E5%B1%9E%E6%80%A7.csv"
           },
           "native_record_id": null,
-          "appearance_status": "PENDING_SOURCE_PRESET_MATCH"
+          "appearance_status": "SOURCE_PRESET_NATIVE_PAL_RUNTIME_PENDING",
+          "game_appearance": {
+            "profile_id": "APPEARANCE:UID:53180825",
+            "fields": {
+              "hair": 19,
+              "hair_color": 2,
+              "facial_hair": 4,
+              "facial_color": 1,
+              "skin_shade": 0,
+              "body_type": 4
+            },
+            "values": [
+              19,
+              2,
+              4,
+              1,
+              0,
+              4
+            ],
+            "editor_display_codes": [
+              "h1",
+              "c",
+              "e",
+              "b",
+              "a",
+              "e"
+            ],
+            "source_type": "WE2002_EDITOR_PRESET_INITIAL_SURNAME_DOB_NATION",
+            "source": "https://github.com/zetaprog/Easy-Mcr-Winning-Eleven-2002-PS1/blob/30af1fe59cf96beee3b066f6cdfcb1b6f3df37cc/fifatomcr/bin/Debug/net8.0-windows10.0.17763.0/mydatabase.db",
+            "source_identity": {
+              "we_id": 264330,
+              "name": "C. Zafeiris",
+              "dob": "2003-02-23"
+            },
+            "runtime_verified": false
+          }
         },
         {
           "candidate_slot": 14,
@@ -1647,7 +2102,42 @@
             "source": "https://github.com/vfxper/fm26/blob/main/2600%E7%90%83%E5%91%98%E5%B1%9E%E6%80%A7.csv"
           },
           "native_record_id": null,
-          "appearance_status": "PENDING_SOURCE_PRESET_MATCH"
+          "appearance_status": "SOURCE_PRESET_NATIVE_PAL_RUNTIME_PENDING",
+          "game_appearance": {
+            "profile_id": "APPEARANCE:UID:36159280",
+            "fields": {
+              "hair": 18,
+              "hair_color": 6,
+              "facial_hair": 0,
+              "facial_color": 1,
+              "skin_shade": 0,
+              "body_type": 0
+            },
+            "values": [
+              18,
+              6,
+              0,
+              1,
+              0,
+              0
+            ],
+            "editor_display_codes": [
+              "g1",
+              "g",
+              "a",
+              "b",
+              "a",
+              "a"
+            ],
+            "source_type": "WE2002_EDITOR_PRESET_INITIAL_SURNAME_DOB_NATION",
+            "source": "https://github.com/zetaprog/Easy-Mcr-Winning-Eleven-2002-PS1/blob/30af1fe59cf96beee3b066f6cdfcb1b6f3df37cc/fifatomcr/bin/Debug/net8.0-windows10.0.17763.0/mydatabase.db",
+            "source_identity": {
+              "we_id": 259633,
+              "name": "G. Konstantelias",
+              "dob": "2003-03-05"
+            },
+            "runtime_verified": false
+          }
         },
         {
           "candidate_slot": 16,
@@ -1755,7 +2245,42 @@
             "source": "https://github.com/vfxper/fm26/blob/main/2600%E7%90%83%E5%91%98%E5%B1%9E%E6%80%A7.csv"
           },
           "native_record_id": null,
-          "appearance_status": "PENDING_SOURCE_PRESET_MATCH"
+          "appearance_status": "SOURCE_PRESET_NATIVE_PAL_RUNTIME_PENDING",
+          "game_appearance": {
+            "profile_id": "APPEARANCE:UID:2000307251",
+            "fields": {
+              "hair": 25,
+              "hair_color": 1,
+              "facial_hair": 0,
+              "facial_color": 1,
+              "skin_shade": 0,
+              "body_type": 1
+            },
+            "values": [
+              25,
+              1,
+              0,
+              1,
+              0,
+              1
+            ],
+            "editor_display_codes": [
+              "l1",
+              "b",
+              "a",
+              "b",
+              "a",
+              "b"
+            ],
+            "source_type": "WE2002_EDITOR_PRESET_INITIAL_SURNAME_DOB_NATION",
+            "source": "https://github.com/zetaprog/Easy-Mcr-Winning-Eleven-2002-PS1/blob/30af1fe59cf96beee3b066f6cdfcb1b6f3df37cc/fifatomcr/bin/Debug/net8.0-windows10.0.17763.0/mydatabase.db",
+            "source_identity": {
+              "we_id": 70497,
+              "name": "K. Karetsas",
+              "dob": "2007-11-19"
+            },
+            "runtime_verified": false
+          }
         },
         {
           "candidate_slot": 17,
@@ -1863,7 +2388,42 @@
             "source": "https://github.com/vfxper/fm26/blob/main/2600%E7%90%83%E5%91%98%E5%B1%9E%E6%80%A7.csv"
           },
           "native_record_id": null,
-          "appearance_status": "PENDING_SOURCE_PRESET_MATCH"
+          "appearance_status": "SOURCE_PRESET_NATIVE_PAL_RUNTIME_PENDING",
+          "game_appearance": {
+            "profile_id": "APPEARANCE:UID:36095783",
+            "fields": {
+              "hair": 20,
+              "hair_color": 2,
+              "facial_hair": 5,
+              "facial_color": 6,
+              "skin_shade": 0,
+              "body_type": 2
+            },
+            "values": [
+              20,
+              2,
+              5,
+              6,
+              0,
+              2
+            ],
+            "editor_display_codes": [
+              "i1",
+              "c",
+              "f",
+              "g",
+              "a",
+              "c"
+            ],
+            "source_type": "WE2002_EDITOR_PRESET_INITIAL_SURNAME_DOB_NATION",
+            "source": "https://github.com/zetaprog/Easy-Mcr-Winning-Eleven-2002-PS1/blob/30af1fe59cf96beee3b066f6cdfcb1b6f3df37cc/fifatomcr/bin/Debug/net8.0-windows10.0.17763.0/mydatabase.db",
+            "source_identity": {
+              "we_id": 246708,
+              "name": "Georgios Masouras",
+              "dob": "1994-01-01"
+            },
+            "runtime_verified": false
+          }
         },
         {
           "candidate_slot": 18,
@@ -1971,7 +2531,42 @@
             "source": "https://github.com/vfxper/fm26/blob/main/2600%E7%90%83%E5%91%98%E5%B1%9E%E6%80%A7.csv"
           },
           "native_record_id": null,
-          "appearance_status": "PENDING_SOURCE_PRESET_MATCH"
+          "appearance_status": "SOURCE_PRESET_NATIVE_PAL_RUNTIME_PENDING",
+          "game_appearance": {
+            "profile_id": "APPEARANCE:UID:36137588",
+            "fields": {
+              "hair": 20,
+              "hair_color": 0,
+              "facial_hair": 0,
+              "facial_color": 0,
+              "skin_shade": 0,
+              "body_type": 1
+            },
+            "values": [
+              20,
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "editor_display_codes": [
+              "i1",
+              "a",
+              "a",
+              "a",
+              "a",
+              "b"
+            ],
+            "source_type": "WE2002_EDITOR_PRESET_NAME_DOB",
+            "source": "https://github.com/zetaprog/Easy-Mcr-Winning-Eleven-2002-PS1/blob/30af1fe59cf96beee3b066f6cdfcb1b6f3df37cc/fifatomcr/bin/Debug/net8.0-windows10.0.17763.0/mydatabase.db",
+            "source_identity": {
+              "we_id": 261478,
+              "name": "Tasos Douvikas",
+              "dob": "1999-08-02"
+            },
+            "runtime_verified": false
+          }
         },
         {
           "candidate_slot": 19,
@@ -2081,7 +2676,42 @@
             "source": "https://github.com/vfxper/fm26/blob/main/2600%E7%90%83%E5%91%98%E5%B1%9E%E6%80%A7.csv"
           },
           "native_record_id": null,
-          "appearance_status": "PENDING_SOURCE_PRESET_MATCH"
+          "appearance_status": "SOURCE_PRESET_NATIVE_PAL_RUNTIME_PENDING",
+          "game_appearance": {
+            "profile_id": "APPEARANCE:UID:36152916",
+            "fields": {
+              "hair": 0,
+              "hair_color": 1,
+              "facial_hair": 0,
+              "facial_color": 1,
+              "skin_shade": 0,
+              "body_type": 1
+            },
+            "values": [
+              0,
+              1,
+              0,
+              1,
+              0,
+              1
+            ],
+            "editor_display_codes": [
+              "a1",
+              "b",
+              "a",
+              "b",
+              "a",
+              "b"
+            ],
+            "source_type": "WE2002_EDITOR_PRESET_NAME_DOB",
+            "source": "https://github.com/zetaprog/Easy-Mcr-Winning-Eleven-2002-PS1/blob/30af1fe59cf96beee3b066f6cdfcb1b6f3df37cc/fifatomcr/bin/Debug/net8.0-windows10.0.17763.0/mydatabase.db",
+            "source_identity": {
+              "we_id": 256948,
+              "name": "Christos Tzolis",
+              "dob": "2002-01-30"
+            },
+            "runtime_verified": false
+          }
         },
         {
           "candidate_slot": 20,
@@ -2304,7 +2934,42 @@
             "source": "https://github.com/vfxper/fm26/blob/main/2600%E7%90%83%E5%91%98%E5%B1%9E%E6%80%A7.csv"
           },
           "native_record_id": null,
-          "appearance_status": "PENDING_SOURCE_PRESET_MATCH"
+          "appearance_status": "SOURCE_PRESET_NATIVE_PAL_RUNTIME_PENDING",
+          "game_appearance": {
+            "profile_id": "APPEARANCE:UID:91151156",
+            "fields": {
+              "hair": 22,
+              "hair_color": 0,
+              "facial_hair": 5,
+              "facial_color": 1,
+              "skin_shade": 1,
+              "body_type": 2
+            },
+            "values": [
+              22,
+              0,
+              5,
+              1,
+              1,
+              2
+            ],
+            "editor_display_codes": [
+              "i3",
+              "a",
+              "f",
+              "b",
+              "b",
+              "c"
+            ],
+            "source_type": "WE2002_EDITOR_PRESET_INITIAL_SURNAME_DOB_NATION",
+            "source": "https://github.com/zetaprog/Easy-Mcr-Winning-Eleven-2002-PS1/blob/30af1fe59cf96beee3b066f6cdfcb1b6f3df37cc/fifatomcr/bin/Debug/net8.0-windows10.0.17763.0/mydatabase.db",
+            "source_identity": {
+              "we_id": 229188,
+              "name": "V. Pavlidis",
+              "dob": "1998-11-21"
+            },
+            "runtime_verified": false
+          }
         },
         {
           "candidate_slot": 22,
@@ -2419,7 +3084,42 @@
             "source": "https://github.com/vfxper/fm26/blob/main/2600%E7%90%83%E5%91%98%E5%B1%9E%E6%80%A7.csv"
           },
           "native_record_id": null,
-          "appearance_status": "PENDING_SOURCE_PRESET_MATCH"
+          "appearance_status": "SOURCE_PRESET_NATIVE_PAL_RUNTIME_PENDING",
+          "game_appearance": {
+            "profile_id": "APPEARANCE:UID:36138739",
+            "fields": {
+              "hair": 19,
+              "hair_color": 1,
+              "facial_hair": 5,
+              "facial_color": 2,
+              "skin_shade": 0,
+              "body_type": 2
+            },
+            "values": [
+              19,
+              1,
+              5,
+              2,
+              0,
+              2
+            ],
+            "editor_display_codes": [
+              "h1",
+              "b",
+              "f",
+              "c",
+              "a",
+              "c"
+            ],
+            "source_type": "WE2002_EDITOR_PRESET_INITIAL_SURNAME_DOB_NATION",
+            "source": "https://github.com/zetaprog/Easy-Mcr-Winning-Eleven-2002-PS1/blob/30af1fe59cf96beee3b066f6cdfcb1b6f3df37cc/fifatomcr/bin/Debug/net8.0-windows10.0.17763.0/mydatabase.db",
+            "source_identity": {
+              "we_id": 258015,
+              "name": "F. Ioannidis",
+              "dob": "2000-01-10"
+            },
+            "runtime_verified": false
+          }
         }
       ]
     },
@@ -2541,7 +3241,42 @@
             "source": "https://github.com/vfxper/fm26/blob/main/2600%E7%90%83%E5%91%98%E5%B1%9E%E6%80%A7.csv"
           },
           "native_record_id": null,
-          "appearance_status": "PENDING_SOURCE_PRESET_MATCH"
+          "appearance_status": "SOURCE_PRESET_NATIVE_PAL_RUNTIME_PENDING",
+          "game_appearance": {
+            "profile_id": "APPEARANCE:UID:59138294",
+            "fields": {
+              "hair": 19,
+              "hair_color": 1,
+              "facial_hair": 5,
+              "facial_color": 0,
+              "skin_shade": 0,
+              "body_type": 3
+            },
+            "values": [
+              19,
+              1,
+              5,
+              0,
+              0,
+              3
+            ],
+            "editor_display_codes": [
+              "h1",
+              "b",
+              "f",
+              "a",
+              "a",
+              "d"
+            ],
+            "source_type": "WE2002_EDITOR_PRESET_NAME_DOB",
+            "source": "https://github.com/zetaprog/Easy-Mcr-Winning-Eleven-2002-PS1/blob/30af1fe59cf96beee3b066f6cdfcb1b6f3df37cc/fifatomcr/bin/Debug/net8.0-windows10.0.17763.0/mydatabase.db",
+            "source_identity": {
+              "we_id": 262621,
+              "name": "Giorgi Mamardashvili",
+              "dob": "2000-09-29"
+            },
+            "runtime_verified": false
+          }
         },
         {
           "candidate_slot": 2,
@@ -2973,7 +3708,42 @@
             "source": "https://github.com/vfxper/fm26/blob/main/2600%E7%90%83%E5%91%98%E5%B1%9E%E6%80%A7.csv"
           },
           "native_record_id": null,
-          "appearance_status": "PENDING_SOURCE_PRESET_MATCH"
+          "appearance_status": "SOURCE_PRESET_NATIVE_PAL_RUNTIME_PENDING",
+          "game_appearance": {
+            "profile_id": "APPEARANCE:UID:2000139890",
+            "fields": {
+              "hair": 26,
+              "hair_color": 1,
+              "facial_hair": 2,
+              "facial_color": 0,
+              "skin_shade": 0,
+              "body_type": 2
+            },
+            "values": [
+              26,
+              1,
+              2,
+              0,
+              0,
+              2
+            ],
+            "editor_display_codes": [
+              "l2",
+              "b",
+              "c",
+              "a",
+              "a",
+              "c"
+            ],
+            "source_type": "WE2002_EDITOR_PRESET_INITIAL_SURNAME_DOB_NATION",
+            "source": "https://github.com/zetaprog/Easy-Mcr-Winning-Eleven-2002-PS1/blob/30af1fe59cf96beee3b066f6cdfcb1b6f3df37cc/fifatomcr/bin/Debug/net8.0-windows10.0.17763.0/mydatabase.db",
+            "source_identity": {
+              "we_id": 70252,
+              "name": "S. Goglichidze",
+              "dob": "2004-06-25"
+            },
+            "runtime_verified": false
+          }
         },
         {
           "candidate_slot": 6,
@@ -3412,7 +4182,42 @@
             "source": "https://github.com/vfxper/fm26/blob/main/2600%E7%90%83%E5%91%98%E5%B1%9E%E6%80%A7.csv"
           },
           "native_record_id": null,
-          "appearance_status": "PENDING_SOURCE_PRESET_MATCH"
+          "appearance_status": "SOURCE_PRESET_NATIVE_PAL_RUNTIME_PENDING",
+          "game_appearance": {
+            "profile_id": "APPEARANCE:UID:59115661",
+            "fields": {
+              "hair": 29,
+              "hair_color": 0,
+              "facial_hair": 5,
+              "facial_color": 0,
+              "skin_shade": 0,
+              "body_type": 1
+            },
+            "values": [
+              29,
+              0,
+              5,
+              0,
+              0,
+              1
+            ],
+            "editor_display_codes": [
+              "n1",
+              "a",
+              "f",
+              "a",
+              "a",
+              "b"
+            ],
+            "source_type": "WE2002_EDITOR_PRESET_INITIAL_SURNAME_DOB_NATION",
+            "source": "https://github.com/zetaprog/Easy-Mcr-Winning-Eleven-2002-PS1/blob/30af1fe59cf96beee3b066f6cdfcb1b6f3df37cc/fifatomcr/bin/Debug/net8.0-windows10.0.17763.0/mydatabase.db",
+            "source_identity": {
+              "we_id": 260813,
+              "name": "G. Kochorashvili",
+              "dob": "1999-06-29"
+            },
+            "runtime_verified": false
+          }
         },
         {
           "candidate_slot": 10,
@@ -3527,7 +4332,42 @@
             "source": "https://github.com/vfxper/fm26/blob/main/2600%E7%90%83%E5%91%98%E5%B1%9E%E6%80%A7.csv"
           },
           "native_record_id": null,
-          "appearance_status": "PENDING_SOURCE_PRESET_MATCH"
+          "appearance_status": "SOURCE_PRESET_NATIVE_PAL_RUNTIME_PENDING",
+          "game_appearance": {
+            "profile_id": "APPEARANCE:UID:59130638",
+            "fields": {
+              "hair": 27,
+              "hair_color": 1,
+              "facial_hair": 6,
+              "facial_color": 1,
+              "skin_shade": 0,
+              "body_type": 1
+            },
+            "values": [
+              27,
+              1,
+              6,
+              1,
+              0,
+              1
+            ],
+            "editor_display_codes": [
+              "l3",
+              "b",
+              "g",
+              "b",
+              "a",
+              "b"
+            ],
+            "source_type": "WE2002_EDITOR_PRESET_NAME_DOB",
+            "source": "https://github.com/zetaprog/Easy-Mcr-Winning-Eleven-2002-PS1/blob/30af1fe59cf96beee3b066f6cdfcb1b6f3df37cc/fifatomcr/bin/Debug/net8.0-windows10.0.17763.0/mydatabase.db",
+            "source_identity": {
+              "we_id": 247635,
+              "name": "Khvicha Kvaratskhelia",
+              "dob": "2001-02-12"
+            },
+            "runtime_verified": false
+          }
         },
         {
           "candidate_slot": 11,
@@ -3635,7 +4475,42 @@
             "source": "https://github.com/vfxper/fm26/blob/main/2600%E7%90%83%E5%91%98%E5%B1%9E%E6%80%A7.csv"
           },
           "native_record_id": null,
-          "appearance_status": "PENDING_SOURCE_PRESET_MATCH"
+          "appearance_status": "SOURCE_PRESET_NATIVE_PAL_RUNTIME_PENDING",
+          "game_appearance": {
+            "profile_id": "APPEARANCE:UID:59065573",
+            "fields": {
+              "hair": 20,
+              "hair_color": 1,
+              "facial_hair": 2,
+              "facial_color": 1,
+              "skin_shade": 0,
+              "body_type": 3
+            },
+            "values": [
+              20,
+              1,
+              2,
+              1,
+              0,
+              3
+            ],
+            "editor_display_codes": [
+              "i1",
+              "b",
+              "c",
+              "b",
+              "a",
+              "d"
+            ],
+            "source_type": "WE2002_EDITOR_PRESET_INITIAL_SURNAME_DOB_NATION",
+            "source": "https://github.com/zetaprog/Easy-Mcr-Winning-Eleven-2002-PS1/blob/30af1fe59cf96beee3b066f6cdfcb1b6f3df37cc/fifatomcr/bin/Debug/net8.0-windows10.0.17763.0/mydatabase.db",
+            "source_identity": {
+              "we_id": 239755,
+              "name": "S. Lobjanidze",
+              "dob": "1994-12-18"
+            },
+            "runtime_verified": false
+          }
         },
         {
           "candidate_slot": 12,
@@ -3743,7 +4618,42 @@
             "source": "https://github.com/vfxper/fm26/blob/main/2600%E7%90%83%E5%91%98%E5%B1%9E%E6%80%A7.csv"
           },
           "native_record_id": null,
-          "appearance_status": "PENDING_SOURCE_PRESET_MATCH"
+          "appearance_status": "SOURCE_PRESET_NATIVE_PAL_RUNTIME_PENDING",
+          "game_appearance": {
+            "profile_id": "APPEARANCE:UID:59092399",
+            "fields": {
+              "hair": 19,
+              "hair_color": 1,
+              "facial_hair": 5,
+              "facial_color": 0,
+              "skin_shade": 0,
+              "body_type": 2
+            },
+            "values": [
+              19,
+              1,
+              5,
+              0,
+              0,
+              2
+            ],
+            "editor_display_codes": [
+              "h1",
+              "b",
+              "f",
+              "a",
+              "a",
+              "c"
+            ],
+            "source_type": "WE2002_EDITOR_PRESET_INITIAL_SURNAME_DOB_NATION",
+            "source": "https://github.com/zetaprog/Easy-Mcr-Winning-Eleven-2002-PS1/blob/30af1fe59cf96beee3b066f6cdfcb1b6f3df37cc/fifatomcr/bin/Debug/net8.0-windows10.0.17763.0/mydatabase.db",
+            "source_identity": {
+              "we_id": 245058,
+              "name": "O. Kiteishvili",
+              "dob": "1996-03-26"
+            },
+            "runtime_verified": false
+          }
         },
         {
           "candidate_slot": 13,
@@ -3851,7 +4761,42 @@
             "source": "https://github.com/vfxper/fm26/blob/main/2600%E7%90%83%E5%91%98%E5%B1%9E%E6%80%A7.csv"
           },
           "native_record_id": null,
-          "appearance_status": "PENDING_SOURCE_PRESET_MATCH"
+          "appearance_status": "SOURCE_PRESET_NATIVE_PAL_RUNTIME_PENDING",
+          "game_appearance": {
+            "profile_id": "APPEARANCE:UID:2000062393",
+            "fields": {
+              "hair": 26,
+              "hair_color": 1,
+              "facial_hair": 5,
+              "facial_color": 0,
+              "skin_shade": 0,
+              "body_type": 3
+            },
+            "values": [
+              26,
+              1,
+              5,
+              0,
+              0,
+              3
+            ],
+            "editor_display_codes": [
+              "l2",
+              "b",
+              "f",
+              "a",
+              "a",
+              "d"
+            ],
+            "source_type": "WE2002_EDITOR_PRESET_INITIAL_SURNAME_DOB_NATION",
+            "source": "https://github.com/zetaprog/Easy-Mcr-Winning-Eleven-2002-PS1/blob/30af1fe59cf96beee3b066f6cdfcb1b6f3df37cc/fifatomcr/bin/Debug/net8.0-windows10.0.17763.0/mydatabase.db",
+            "source_identity": {
+              "we_id": 70195,
+              "name": "A. Mekvabishvili",
+              "dob": "2001-06-05"
+            },
+            "runtime_verified": false
+          }
         },
         {
           "candidate_slot": 14,
@@ -4607,7 +5552,42 @@
             "source": "https://github.com/vfxper/fm26/blob/main/2600%E7%90%83%E5%91%98%E5%B1%9E%E6%80%A7.csv"
           },
           "native_record_id": null,
-          "appearance_status": "PENDING_SOURCE_PRESET_MATCH"
+          "appearance_status": "SOURCE_PRESET_NATIVE_PAL_RUNTIME_PENDING",
+          "game_appearance": {
+            "profile_id": "APPEARANCE:UID:59123271",
+            "fields": {
+              "hair": 20,
+              "hair_color": 2,
+              "facial_hair": 5,
+              "facial_color": 2,
+              "skin_shade": 0,
+              "body_type": 2
+            },
+            "values": [
+              20,
+              2,
+              5,
+              2,
+              0,
+              2
+            ],
+            "editor_display_codes": [
+              "i1",
+              "c",
+              "f",
+              "c",
+              "a",
+              "c"
+            ],
+            "source_type": "WE2002_EDITOR_PRESET_INITIAL_SURNAME_DOB_NATION",
+            "source": "https://github.com/zetaprog/Easy-Mcr-Winning-Eleven-2002-PS1/blob/30af1fe59cf96beee3b066f6cdfcb1b6f3df37cc/fifatomcr/bin/Debug/net8.0-windows10.0.17763.0/mydatabase.db",
+            "source_identity": {
+              "we_id": 241168,
+              "name": "G. Chakvetadze",
+              "dob": "1999-08-29"
+            },
+            "runtime_verified": false
+          }
         },
         {
           "candidate_slot": 21,
@@ -4715,7 +5695,42 @@
             "source": "https://github.com/vfxper/fm26/blob/main/2600%E7%90%83%E5%91%98%E5%B1%9E%E6%80%A7.csv"
           },
           "native_record_id": null,
-          "appearance_status": "PENDING_SOURCE_PRESET_MATCH"
+          "appearance_status": "SOURCE_PRESET_NATIVE_PAL_RUNTIME_PENDING",
+          "game_appearance": {
+            "profile_id": "APPEARANCE:UID:59133252",
+            "fields": {
+              "hair": 26,
+              "hair_color": 1,
+              "facial_hair": 5,
+              "facial_color": 0,
+              "skin_shade": 0,
+              "body_type": 1
+            },
+            "values": [
+              26,
+              1,
+              5,
+              0,
+              0,
+              1
+            ],
+            "editor_display_codes": [
+              "l2",
+              "b",
+              "f",
+              "a",
+              "a",
+              "b"
+            ],
+            "source_type": "WE2002_EDITOR_PRESET_INITIAL_SURNAME_DOB_NATION",
+            "source": "https://github.com/zetaprog/Easy-Mcr-Winning-Eleven-2002-PS1/blob/30af1fe59cf96beee3b066f6cdfcb1b6f3df37cc/fifatomcr/bin/Debug/net8.0-windows10.0.17763.0/mydatabase.db",
+            "source_identity": {
+              "we_id": 271688,
+              "name": "Z. Davitashvili",
+              "dob": "2001-02-15"
+            },
+            "runtime_verified": false
+          }
         },
         {
           "candidate_slot": 22,
@@ -4823,13 +5838,48 @@
             "source": "https://github.com/vfxper/fm26/blob/main/2600%E7%90%83%E5%91%98%E5%B1%9E%E6%80%A7.csv"
           },
           "native_record_id": null,
-          "appearance_status": "PENDING_SOURCE_PRESET_MATCH"
+          "appearance_status": "SOURCE_PRESET_NATIVE_PAL_RUNTIME_PENDING",
+          "game_appearance": {
+            "profile_id": "APPEARANCE:UID:49043189",
+            "fields": {
+              "hair": 14,
+              "hair_color": 1,
+              "facial_hair": 2,
+              "facial_color": 0,
+              "skin_shade": 0,
+              "body_type": 1
+            },
+            "values": [
+              14,
+              1,
+              2,
+              0,
+              0,
+              1
+            ],
+            "editor_display_codes": [
+              "e2",
+              "b",
+              "c",
+              "a",
+              "a",
+              "b"
+            ],
+            "source_type": "WE2002_EDITOR_PRESET_NAME_DOB",
+            "source": "https://github.com/zetaprog/Easy-Mcr-Winning-Eleven-2002-PS1/blob/30af1fe59cf96beee3b066f6cdfcb1b6f3df37cc/fifatomcr/bin/Debug/net8.0-windows10.0.17763.0/mydatabase.db",
+            "source_identity": {
+              "we_id": 254551,
+              "name": "Georges Mikautadze",
+              "dob": "2000-10-31"
+            },
+            "runtime_verified": false
+          }
         }
       ]
     }
   ],
   "qa": {
-    "found": 39,
+    "found": 44,
     "requested": 44,
     "fetch_ranges": [
       [
@@ -4853,7 +5903,12 @@
     "attribute_fields": 660,
     "estimated_weights": 44,
     "reused_source_weights": 0,
-    "existing_ml_links": 7
+    "existing_ml_links": 7,
+    "appearance_source_presets": 30,
+    "appearance_pending": 14,
+    "appearance_runtime_verified": 0,
+    "appearance_fields_assigned": 180
   },
-  "status": "PLAYER_PROFILES_SOURCE_CANDIDATES"
+  "status": "PLAYER_PROFILES_SOURCE_CANDIDATES",
+  "appearance_policy": "Historical WE editor selector candidate; no ethnicity-to-skin inference. Null / absent fields await independent visual evidence. All selectors need PAL runtime validation."
 }
