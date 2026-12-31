@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "channel": "stable",
+  "compatibility": "v27",
+  "latest": {
+    "version": "0.9.10",
+    "patchUrl": "https://github.com/Nevmerlyk/ISS26-Updates/releases/download/v0.9.10/ISS26_0.9.10.iss26p",
+    "patchSha256": "f0f3c17cc6f67adecc4f2ffa995264d53932400357e7597e0664b0db5bf1d52e",
+    "baseSha256": "d9b483bdea7774346df437febf038e68cb2c4ad9932a7ad993d3c2b1f620ea44",
+    "resultSha256": "f48c693f11c4868a0b25b019b2ad4d91d846803421920d2c36c2827249378892"
+  },
+  "notes": "ISS26 R13 + V27: 56 Exhibition nations, verified two-card Master League, Savannah fixes. V27-compatible clients only. Existing R5 saves remain in Legacy Stable; explicit protected migration."
+}
