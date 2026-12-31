@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "channel": "stable",
   "latest": {
-    "versionCode": 32,
-    "versionName": "0.10.16",
+    "versionCode": 33,
+    "versionName": "0.10.17",
     "packageName": "com.iss26.android",
-    "apkUrl": "https://github.com/Nevmerlyk/ISS26-Updates/releases/download/android-v0.10.16-stable/ISS26-Android-v0.10.16-Stable.apk",
-    "apkSha256": "fce498856a3cfceb40f7b5a33340289f018f75d3710f25024ced130bf01bb375"
+    "apkUrl": "https://github.com/Nevmerlyk/ISS26-Updates/releases/download/android-v0.10.17-stable/ISS26-Android-v0.10.17-Stable.apk",
+    "apkSha256": "0019dc64d2ecd5ce79a49d99a1a958672c2cf911edab80d684ac99896a014a92"
   },
   "signingCertSha256": "19b6874f7f5a8dce2ec0d505d5195cc003c58cf18b07e895263fe207d9be70db"
 }

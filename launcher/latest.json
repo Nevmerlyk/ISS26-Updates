@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "latest": {
-    "version": "0.9.6.24",
-    "zipUrl": "https://github.com/Nevmerlyk/ISS26-Updates/releases/download/launcher-v0.9.6.24/ISS26-LauncherUpdate.zip",
-    "zipSha256": "499B894453BA7A4557249D0CCB5EC57BB6F4B4D16E3698A37231514BD04B897B",
-    "launcherSha256": "57DBD4FC29DE2E6964F793538AACC32DF90039E6C9F34838E82DA4FC4B77C55E",
-    "updaterSha256": "D5FC7CF2AA0332B3C0EFB47D444FF6C301B54CC546F9C4C3E8EB047786E762EA",
-    "notes": "ISS26 Academy 0.9.6.24 stable: D53 atlas reference, renewed atlas goal, immediate trace handoff on selection changes, GPU Reader atlas indexes, stronger lossless ZIP compression. Stable game patch unchanged."
+    "version": "0.9.6.25",
+    "zipUrl": "https://github.com/Nevmerlyk/ISS26-Updates/releases/download/launcher-v0.9.6.25/ISS26-LauncherUpdate.zip",
+    "zipSha256": "1352fd8bf65031032c2a152cf0ad98c8641f51fd6812b09afeb200cc929cb5b2",
+    "launcherSha256": "414f2edfacd8b9ced4aa96b0291e73b24190dae27af7bfa109d49663f6f594f4",
+    "updaterSha256": "20eab59f9e1398b5f028a39bea58ce8ce7fc68653b347bcd2c03d30b6d55ff24",
+    "notes": "V27 Stable uses separate memory cards and save states; explicit Legacy Stable R5 and verified migration."
   }
 }
